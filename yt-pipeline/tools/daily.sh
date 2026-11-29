@@ -13,6 +13,7 @@ if [ "$NJ" != "$NS" ]; then
     [ "${sec:-0}" -ge 885 ] && break
   done
 fi
+sec=$(grep -o 'sec [0-9]*' vo2.log | awk '{print $2}'); [ "${sec:-0}" -ge 885 ] || { touch .short; echo "$1 SHORT vo=${sec}s - script needs more words"; exit 2; }
 if [ ! -s final.mp4 ]; then
   for try in 1 2; do JOBS=${JOBS:-2} flock $S/render.lock python3 -u -I $S/tools/build3.py . sources.json >> build3.log 2>&1; rc=$?; echo "build rc=$rc" >> build_rc.log; [ -s final.mp4 ] && break; done; [ -s final.mp4 ] || { echo "$1 BUILD FAIL rc=$rc"; grep -v -E "Deprecation|cov = " build3.log | tail -8; exit 1; }
 fi

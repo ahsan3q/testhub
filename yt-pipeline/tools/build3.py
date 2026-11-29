@@ -66,7 +66,7 @@ for k, f in SRC.items():
     d = dur(f)
     out = subprocess.run(["ffmpeg", "-hide_banner", "-ss", str(d * 0.4), "-i", f, "-t", "20", "-vf", "cropdetect=24:2:0", "-f", "null", "-"], capture_output=True, text=True).stderr
     m = re.findall(r"crop=(\d+:\d+:\d+:\d+)", out)
-    hh = int(subprocess.check_output(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=height", "-of", "csv=p=0", f]).decode().split()[0] or 0)
+    _hs = re.findall(r"\d+", subprocess.check_output(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=height", "-of", "csv=p=0", f]).decode()); hh = int(_hs[0]) if _hs else 0
     info[k] = dict(f=f, d=d, crop=m[-1] if m else None, h=hh)
 
 # ---------------- overlays (label pill + countdown) ----------------

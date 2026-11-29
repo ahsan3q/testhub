@@ -8,9 +8,9 @@ while true; do
   left=0; did=0
   for c in 02 04 03 01 05 06; do
     P=p${c}$VV; grep -q "FINISHED $VV" $P/finish3.log 2>/dev/null && continue; left=1
-    [ -f $P/.dl_ok ] && [ -s $P/script.json ] && [ -s $P/meta.json ] && [ -s $P/thumb/v01_thumbnail.jpg ] && [ -s $P/FOLDER ] || continue
-    ./daily.sh $P ${V[$c]} $VV; did=1; break
+    [ -f $P/.short ] && continue; [ "$(cat $P/.failcount 2>/dev/null || echo 0)" -ge 3 ] && continue; [ -f $P/.dl_ok ] && [ -s $P/script.json ] && [ -s $P/meta.json ] && [ -s $P/thumb/v01_thumbnail.jpg ] && [ -s $P/FOLDER ] || continue
+    ./daily.sh $P ${V[$c]} $VV || echo $(( $(cat $P/.failcount 2>/dev/null || echo 0) + 1 )) > $P/.failcount; did=1; break
   done
-  [ $left = 0 ] && { echo ALL V10 DONE; break; }
+  [ $left = 0 ] && { echo ALL $VV DONE; break; }
   [ $did = 0 ] && sleep 60
 done
