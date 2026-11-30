@@ -1,0 +1,380 @@
+[
+ {
+  "src": [
+   "S27@1-27",
+   "MA@10-100"
+  ],
+  "label": "TIPOS DE PASTA",
+  "cap": "",
+  "txt": "Harina de trigo, agua y, a veces, huevo. Con esos ingredientes tan simples, Italia ha inventado cerca de trescientas diez formas distintas de pasta, conocidas por más de mil trescientos nombres documentados. Hay pasta larga, corta, rellena, en forma de oreja, de mariposa, de concha y hasta de grano de arroz. Hoy vamos a explicar todos los tipos de pasta."
+ },
+ {
+  "src": [
+   "S28@1-27",
+   "MA@10-100"
+  ],
+  "label": "TIPOS DE PASTA",
+  "cap": "TODAS LAS PASTAS",
+  "txt": "Primero veremos de dónde viene la pasta y por qué la historia de Marco Polo es un mito. Luego recorreremos las pastas largas, las cintas de huevo, las pastas cortas, las rellenas y las que se hornean. Y al final cruzaremos el océano para ver qué pasó con la pasta en América, de los fideos latinos a los macarrones con queso."
+ },
+ {
+  "src": [
+   "S24@1-27",
+   "MC@295-401"
+  ],
+  "label": "EL ORIGEN",
+  "cap": "EL MITO DE MARCO POLO",
+  "txt": "Empecemos con un mito. Mucha gente cree que Marco Polo trajo la pasta de China a Italia, pero muchos historiadores consideran que es solo una leyenda. Una de las pruebas más antiguas está en Sicilia: en 1154, el geógrafo árabe al Idrisi, que trabajaba para el rey normando Rogelio segundo, describió una pasta seca que se fabricaba y se exportaba desde la isla."
+ },
+ {
+  "src": [
+   "S24@2-27",
+   "MA@10-100"
+  ],
+  "label": "EL ORIGEN",
+  "cap": "ITRIYYA",
+  "txt": "Esa pasta seca y larga se llamaba itriyya, y según los registros, a mediados del siglo doce ya había granjas en Sicilia que la producían en grandes cantidades, tanto para la isla como para exportar. El lugar mencionado es Trabia, cerca de Palermo. La pasta seca tenía una gran ventaja: se podía guardar durante meses y llevar en los barcos."
+ },
+ {
+  "src": [
+   "S28@2-27",
+   "MC@295-401"
+  ],
+  "label": "SECA O FRESCA",
+  "cap": "DOS GRANDES FAMILIAS",
+  "txt": "Desde entonces, la pasta se divide en dos grandes familias. La pasta seca, casi siempre industrial, se hace con sémola de trigo duro y agua, y se moldea pasando la masa a presión por un molde. La pasta fresca, en cambio, se hace tradicionalmente a mano, a menudo con huevo y harina suave, y se cocina en muy pocos minutos."
+ },
+ {
+  "src": [
+   "MA@10-100",
+   "S24@3-27"
+  ],
+  "label": "SECA O FRESCA",
+  "cap": "LA LEY ITALIANA",
+  "txt": "En Italia esto se toma muy en serio. La ley italiana dice que la pasta seca común solo puede hacerse con sémola de trigo duro y agua, con un máximo de tres por ciento de harina de trigo suave. Y fue en Nápoles, a principios del siglo diecisiete, donde aparecieron las primeras máquinas sencillas para amasar y prensar la pasta, lo que la volvió mucho más barata."
+ },
+ {
+  "src": [
+   "S1@1-27",
+   "FA@5-40"
+  ],
+  "label": "PASTAS LARGAS",
+  "cap": "ESPAGUETI",
+  "txt": "Empezamos con la más famosa del mundo: el espagueti. Su nombre en italiano significa cordelitos, porque viene de spago, que quiere decir cordel. Es una pasta larga, delgada, maciza y cilíndrica. Originalmente era mucho más larga que hoy; las versiones más cortas se hicieron populares en la segunda mitad del siglo veinte."
+ },
+ {
+  "src": [
+   "S1@2-27",
+   "CD@5-40"
+  ],
+  "label": "PASTAS LARGAS",
+  "cap": "DOS HORAS HIRVIENDO",
+  "txt": "Y un dato que sorprende: en el siglo quince, el cocinero Martino da Como recomendaba hervir sus macarrones sicilianos durante dos horas, hasta dejarlos muy blandos. Nada de al dente. La palabra spago aparece por primera vez en la cocina en una de sus recetas, cuando dice que la pasta debe cortarse tan delgada como un cordel."
+ },
+ {
+  "src": [
+   "S13@1-27",
+   "S1@2-27"
+  ],
+  "label": "PASTAS LARGAS",
+  "cap": "CAPELLINI Y VERMICELLI",
+  "txt": "El espagueti tiene toda una familia. El spaghettoni es más grueso, el spaghettini es más delgado y el vermicelli queda en medio. El capellini, que quiere decir cabellitos, es todavía más fino, y el capelli d angelo, el cabello de ángel, es el más delgado de todos. En España y en México, estas pastas finas se parten, se doran y se hierven en caldo con jitomate para hacer la clásica sopa de fideo."
+ },
+ {
+  "src": [
+   "S10@1-27",
+   "S23@1-27"
+  ],
+  "label": "PASTAS LARGAS",
+  "cap": "BUCATINI",
+  "txt": "Ahora, un espagueti con truco: el bucatini. Parece un espagueti grueso, pero tiene un agujero que lo recorre por dentro. Su nombre viene de buco, que significa agujero. Es típico de Roma, donde se sirve con salsa amatriciana, hecha con guanciale, la carne curada de la papada del cerdo. Y como no se puede hacer con rodillo, siempre se fabrica a presión."
+ },
+ {
+  "src": [
+   "S13@1-27",
+   "S21@1-27"
+  ],
+  "label": "PASTAS LARGAS",
+  "cap": "LINGUINE",
+  "txt": "El linguine se parece al espagueti, pero es aplanado, con un corte ovalado. Su nombre quiere decir lengüitas. Nació en Génova, y un economista genovés, Giulio Giacchero, escribió que en el siglo dieciocho era el plato de fiesta de las familias de Liguria, servido con pesto de albahaca, ejotes y papas. Hoy los napolitanos lo prefieren con mariscos."
+ },
+ {
+  "src": [
+   "S17@1-27",
+   "S28@3-27"
+  ],
+  "label": "CINTAS DE HUEVO",
+  "cap": "TAGLIATELLE",
+  "txt": "Pasamos a las cintas de pasta fresca. La tagliatelle, cuyo nombre viene de tagliare, cortar, es típica de Emilia-Romaña y Las Marcas. La receta tradicional lleva un huevo por cada cien gramos de harina. Uno de sus primeros registros escritos aparece en 1549, en un tratado de Cristoforo di Messisbugo, mayordomo de la casa de Este en Ferrara."
+ },
+ {
+  "src": [
+   "S17@2-27",
+   "S12@1-27"
+  ],
+  "label": "CINTAS DE HUEVO",
+  "cap": "LA TAGLIATELLA DE ORO",
+  "txt": "Y aquí viene una de las curiosidades más famosas de la cocina italiana. En la cámara de comercio de Bolonia hay una vitrina con una réplica de oro macizo de una tagliatella, para mostrar el ancho correcto de la pasta. Su pareja ideal es una salsa espesa de carne, el famoso ragú boloñés."
+ },
+ {
+  "src": [
+   "S28@1-27",
+   "S28@2-27"
+  ],
+  "label": "CINTAS DE HUEVO",
+  "cap": "FETTUCCINE",
+  "txt": "Las fettuccine son la versión romana: un poco más anchas y gruesas que las tagliatelle, también hechas con huevo. Su plato más famoso es el fettuccine Alfredo, creado y bautizado en un restaurante de Roma a principios del siglo veinte, como un espectáculo frente a la mesa. En Estados Unidos se hace con crema, algo casi desconocido en Italia."
+ },
+ {
+  "src": [
+   "S12@2-27",
+   "S17@3-27"
+  ],
+  "label": "CINTAS DE HUEVO",
+  "cap": "PAPPARDELLE",
+  "txt": "Y la más ancha de las cintas: la pappardelle, de la región de Toscana. Su nombre viene del verbo pappare, que quiere decir devorar o comer con ganas. Las frescas miden de dos a tres centímetros de ancho y a veces tienen los bordes ondulados. Las secas se venden en forma de nidos, para que no se rompan."
+ },
+ {
+  "src": [
+   "S2@1-27",
+   "S11@1-27"
+  ],
+  "label": "PASTAS CORTAS",
+  "cap": "PENNE",
+  "txt": "Ahora, las pastas cortas, empezando por el penne. Su nombre significa plumas: cuando se inventó, imitaba la punta de acero de las plumas fuente. Y es una de las pocas pastas con fecha de nacimiento: en 1865, Giovanni Battista Capurro, un fabricante de pasta de Génova, patentó una máquina que cortaba la pasta fresca en diagonal sin aplastarla. Puede ser lisa o con rayas."
+ },
+ {
+  "src": [
+   "S11@2-27",
+   "S2@2-27"
+  ],
+  "label": "PASTAS CORTAS",
+  "cap": "RIGATONI Y ZITI",
+  "txt": "El rigatoni es un tubo más grande que el penne, con estrías a lo largo y los extremos cortados derechos. Su nombre viene de rigato, rayado, y esas rayas atrapan mejor la salsa y el queso. Su primo liso es el ziti, de Sicilia, cuyo nombre se traduce como novios: durante mucho tiempo fue el plato obligado de las bodas sicilianas."
+ },
+ {
+  "src": [
+   "S27@1-27",
+   "S11@3-27"
+  ],
+  "label": "PASTAS CORTAS",
+  "cap": "PACCHERI",
+  "txt": "Y si quieres un tubo gigante, está el paccheri, de la región de Campania. Su nombre viene de una palabra napolitana que significa bofetadas, y se dice que es por el sonido que hacen al comerlos. Son tan grandes que a veces se rellenan, y en el plato muchas veces se abren y quedan como una hoja plana."
+ },
+ {
+  "src": [
+   "S3@1-27",
+   "MC@295-401"
+  ],
+  "label": "PASTAS CORTAS",
+  "cap": "FUSILLI",
+  "txt": "El fusilli tiene forma de tornillo o de sacacorchos. Su nombre viene de fuso, el huso de hilar, porque tradicionalmente la masa se enrollaba alrededor de una varilla. En Sicilia se le llama busiata, de una palabra árabe que nombraba la caña delgada que se usaba para enrollarla. En Estados Unidos y Canadá se le conoce como rotini."
+ },
+ {
+  "src": [
+   "S4@1-27",
+   "S4@2-27"
+  ],
+  "label": "PASTAS CORTAS",
+  "cap": "FARFALLE",
+  "txt": "La farfalle es la pasta en forma de mariposa, que es justo lo que significa su nombre. En Emilia-Romaña la llaman con una palabra local que quiere decir moñitos. Se forma pellizcando por el centro un pequeño rectángulo de pasta, y existe desde el siglo dieciséis. Las de colores verde, blanco y rojo imitan la bandera de Italia."
+ },
+ {
+  "src": [
+   "S14@1-27",
+   "S15@1-27"
+  ],
+  "label": "PASTAS CORTAS",
+  "cap": "CONCHIGLIE",
+  "txt": "La conchiglie tiene forma de concha marina, y su hueco funciona como una cucharita para la salsa. Tiene una versión grande, la conchiglioni, que se rellena, y una miniatura para sopas. En 2021, un fabricante italiano tuvo que pedir disculpas por anunciarla con su viejo nombre, abissine, que recordaba la ocupación fascista de Etiopía."
+ },
+ {
+  "src": [
+   "S5@1-27",
+   "S5@2-27"
+  ],
+  "label": "PASTAS CORTAS",
+  "cap": "ORECCHIETTE",
+  "txt": "La orecchiette, de la región de Apulia, recibe su nombre de orecchia, oreja, por su forma de pequeño domo. Se hace a mano: se corta un cubito de masa, se arrastra sobre la tabla con un cuchillo y se voltea sobre el pulgar. El plato más típico es orecchiette con cime di rapa, las hojas del nabo, con ajo, anchoas y chile."
+ },
+ {
+  "src": [
+   "S5@2-27",
+   "S21@2-27"
+  ],
+  "label": "PASTAS CORTAS",
+  "cap": "LAS ABUELAS DE BARI",
+  "txt": "En el barrio viejo de Bari, en la calle llamada Arco Basso, las mujeres hacen orecchiette a mano frente a sus casas y las venden a los turistas. Se volvieron un símbolo de la cocina del sur de Italia. Aunque en 2025, una redada encontró máquinas en algunas casas, y tres mujeres fueron condenadas por vender pasta de fábrica como si fuera hecha a mano."
+ },
+ {
+  "src": [
+   "S21@3-27",
+   "S15@2-27"
+  ],
+  "label": "PASTAS CORTAS",
+  "cap": "TROFIE Y ORZO",
+  "txt": "Dos más, muy pequeñas. La trofie, de Liguria, es una pasta corta y retorcida que se cree que nació en Sori, cerca de Génova, y que casi siempre se sirve con pesto. Y el orzo, que parece un grano grande de arroz. En España, a esta misma pasta se le llama piñones, porque se parece a las semillas del pino."
+ },
+ {
+  "src": [
+   "S5@2-27",
+   "MC@295-401"
+  ],
+  "label": "PASTAS CORTAS",
+  "cap": "CAVATELLI",
+  "txt": "Y una prueba de lo complicado que es nombrar la pasta en Italia: el cavatelli, una conchita pequeña de sémola típica del sur, tiene decenas de nombres según el pueblo. En Basilicata, Apulia, Campania, Molise y Sicilia la llaman de maneras distintas. Y en Teggiano, en Campania, una versión más grande y plana se come el Domingo de Ramos, porque su forma recuerda una hoja de palma."
+ },
+ {
+  "src": [
+   "S21@4-27",
+   "S13@2-27"
+  ],
+  "label": "LAS SALSAS",
+  "cap": "PESTO",
+  "txt": "Antes de seguir, hablemos de dos salsas que van ligadas a estas pastas. El pesto nació en Génova, y su nombre viene de un verbo genovés que significa machacar, porque la albahaca, el ajo, los piñones, el queso y el aceite se muelen en un mortero de mármol con un mazo de madera. Curiosamente, la albahaca solo aparece documentada en la receta desde la década de 1850."
+ },
+ {
+  "src": [
+   "S10@2-27",
+   "S23@2-27"
+  ],
+  "label": "LAS SALSAS",
+  "cap": "GRICIA Y AMATRICIANA",
+  "txt": "Y en Roma, la reina de las salsas sencillas es la gricia: solo guanciale, queso pecorino romano y pimienta negra. Es tan parecida a la amatriciana que también se le llama amatriciana blanca. De hecho, en el pueblo de Amatrice, todavía en los años sesenta, la amatriciana se preparaba sin jitomate, igual que la gricia."
+ },
+ {
+  "src": [
+   "S9@1-27",
+   "S9@2-27"
+  ],
+  "label": "LOS ÑOQUIS",
+  "cap": "GNOCCHI",
+  "txt": "Los ñoquis son un caso especial: más que pasta, son pequeñas bolitas de masa. Su nombre podría venir de nocchio, un nudo en la madera, o de nocca, nudillo. Existían desde la época romana, pero la papa llegó a la receta hasta finales del siglo diecinueve, cuando moler trigo se volvió demasiado caro para los pequeños campesinos del norte y centro de Italia."
+ },
+ {
+  "src": [
+   "S9@2-27",
+   "S28@4-27"
+  ],
+  "label": "LOS ÑOQUIS",
+  "cap": "EL 29 DE CADA MES",
+  "txt": "Y en América del Sur, los ñoquis tienen su propia tradición. En Argentina, Uruguay y Paraguay se acostumbra comer ñoquis el día veintinueve de cada mes, y algunas personas ponen dinero debajo del plato para atraer la prosperidad. Si alguna vez te invitan a comer ñoquis un veintinueve, ya sabes por qué."
+ },
+ {
+  "src": [
+   "S7@1-27",
+   "CM@5-40"
+  ],
+  "label": "PASTAS RELLENAS",
+  "cap": "RAVIOLI",
+  "txt": "Pasamos a las pastas rellenas, empezando por el ravioli: un relleno envuelto en una capa delgada de masa, casi siempre cuadrado. Aparece en el siglo catorce, en las cartas del comerciante Francesco Datini, de Prato, y en un libro de cocina inglés de la misma época. En 1549, el cocinero Bartolomeo Scappi los sirvió con pollo hervido durante el cónclave papal."
+ },
+ {
+  "src": [
+   "S7@2-27",
+   "CB@5-40"
+  ],
+  "label": "PASTAS RELLENAS",
+  "cap": "RAVIOLI EN LATA",
+  "txt": "El ravioli en lata tiene una historia curiosa: lo impulsó el ejército italiano durante la Primera Guerra Mundial, y luego lo popularizaron marcas como Heinz y Buitoni en Europa, y Chef Boyardee en Estados Unidos. Y en la ciudad de San Luis, Misuri, inventaron una versión empanizada y frita, el ravioli tostado, que se come como botana."
+ },
+ {
+  "src": [
+   "S6@1-27",
+   "S6@2-27"
+  ],
+  "label": "PASTAS RELLENAS",
+  "cap": "TORTELLINI",
+  "txt": "El tortellini es un anillito relleno de carne de cerdo, jamón, mortadela, queso parmesano, huevo y nuez moscada, servido en caldo de capón. Bolonia y Módena se pelean por haberlo inventado. Una receta con un nombre parecido aparece en 1570, en los escritos de Bartolomeo Scappi."
+ },
+ {
+  "src": [
+   "S6@2-27",
+   "S7@2-27"
+  ],
+  "label": "PASTAS RELLENAS",
+  "cap": "EL OMBLIGO DE VENUS",
+  "txt": "Y tiene la leyenda más romántica de toda la pasta. Según un relato del siglo diecinueve, la diosa Venus se hospedó en una posada de Castelfranco Emilia, entre Bolonia y Módena. El posadero, deslumbrado, la espió por el ojo de la cerradura y solo alcanzó a ver su ombligo. Inspirado, creó una pasta con esa forma. Hasta hoy, el pueblo celebra un festival en su honor."
+ },
+ {
+  "src": [
+   "S8@1-27",
+   "S19@1-27"
+  ],
+  "label": "AL HORNO",
+  "cap": "LASAÑA",
+  "txt": "Y llegamos a las pastas que terminan en el horno. La lasaña son láminas anchas y planas que se alternan en capas con salsa, carne y queso, y se hornean juntas. La versión más conocida fuera de Italia es la de Bolonia, con ragú de carne, salsa bechamel y queso parmesano. En Nápoles, en cambio, la lasaña es un plato de Carnaval. Y ya en la antigua Roma, el libro de cocina de Apicio describía un platillo en capas muy parecido."
+ },
+ {
+  "src": [
+   "S19@2-27",
+   "S8@2-27"
+  ],
+  "label": "AL HORNO",
+  "cap": "CANELONES",
+  "txt": "Los canelones son tubos de pasta de huevo rellenos, por ejemplo de espinaca y ricota o de carne molida, que se cubren de salsa y se hornean. Su nombre significa cañas grandes. Y en Cataluña son un plato tradicional del día de San Esteban, el veintiséis de diciembre, donde se les llama canelons."
+ },
+ {
+  "src": [
+   "S25@1-27",
+   "S13@2-27"
+  ],
+  "label": "EN AMÉRICA",
+  "cap": "FIDEOS Y FIDEUÀ",
+  "txt": "Ahora, la pasta fuera de Italia. En España nació la fideuà, un platillo de mariscos de la costa de Valencia, parecido a la paella pero con fideos en lugar de arroz. Según la historia más contada, hacia 1930 el cocinero de un barco de Gandía usó fideos en vez de arroz, para que al capitán, que se comía todo el arroz, le gustara menos el plato y alcanzara para los marineros."
+ },
+ {
+  "src": [
+   "S18@1-27",
+   "KR@2-30"
+  ],
+  "label": "EN AMÉRICA",
+  "cap": "MACARRONES",
+  "txt": "Y en Estados Unidos, la estrella fue el macarrón, la pasta en forma de tubito curvo. Esa curva se forma porque la masa sale más rápido de un lado del molde que del otro. En 1802, el presidente Thomas Jefferson sirvió un pastel llamado macaroni en una cena de Estado, y una teoría dice que fue su cocinero, James Hemings, quien trajo la receta desde Francia."
+ },
+ {
+  "src": [
+   "S18@2-27",
+   "KR@5-32"
+  ],
+  "label": "EN AMÉRICA",
+  "cap": "KRAFT 1937",
+  "txt": "Pero el gran salto llegó en 1937, cuando Kraft lanzó su caja de macarrones con queso con el lema: prepara una comida para cuatro en nueve minutos. En este anuncio de 1958, Kraft presumía que salía a cinco centavos por porción. En Canadá se le conoce como Kraft Dinner, y es tan popular que, según algunas estimaciones, los canadienses compran casi la cuarta parte de los siete millones de cajas que se venden cada semana en el mundo."
+ },
+ {
+  "src": [
+   "CB@10-60",
+   "CD@10-55"
+  ],
+  "label": "EN AMÉRICA",
+  "cap": "CHEF BOYARDEE",
+  "txt": "Estos comerciales de los años cincuenta muestran otra cara de la pasta en Estados Unidos: la de la lata y la caja. Chef Boyardee vendía su cena de espagueti en caja, con la pasta y la salsa juntas, y su salsa con carne en lata; Franco American anunciaba su espagueti enlatado en programas de la tarde. La promesa era la misma: una cena italiana en minutos."
+ },
+ {
+  "src": [
+   "MA@10-100",
+   "S27@3-27"
+  ],
+  "label": "EN EL MUNDO",
+  "cap": "ITALIA, ESTADOS UNIDOS Y TÚNEZ",
+  "txt": "Hoy la pasta se come en todo el planeta. En 2015 y 2016, los mayores productores de pasta seca fueron Italia, con tres millones doscientas mil toneladas, Estados Unidos, con dos millones, Turquía, Brasil y Rusia. Y aunque parezca raro, el segundo país que más pasta come por persona es Túnez, donde la llevaron inmigrantes sicilianos en los siglos diecinueve y veinte."
+ },
+ {
+  "src": [
+   "S27@2-27",
+   "MA@10-100"
+  ],
+  "label": "TIPOS DE PASTA",
+  "cap": "",
+  "txt": "Espagueti, bucatini y linguine; tagliatelle, fettuccine y pappardelle; penne, rigatoni, fusilli, farfalle, conchiglie y orecchiette; ravioli, tortellini, lasaña y canelones, sin olvidar los ñoquis del veintinueve. Más de trescientas formas, y todas nacieron de la misma masa de trigo y agua."
+ },
+ {
+  "src": [
+   "S1@2-27",
+   "S28@5-27"
+  ],
+  "label": "TIPOS DE PASTA",
+  "cap": "",
+  "txt": "¿Cuál es tu pasta favorita? ¿Eres de espagueti, de ñoquis o de lasaña? ¿Y ya sabías que Marco Polo no trajo la pasta de China? Cuéntanos en los comentarios. Y si te gustó este recorrido por todos los tipos de pasta, suscríbete para más comidas explicadas."
+ }
+]
