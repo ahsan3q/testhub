@@ -1,0 +1,8 @@
+AE flight_of_apollo_11/flight_of_apollo_11_512kb.mp4 @0+1700
+CT ltmm1969/01 - The Great Carrot-Train Robbery.mp4 @0+full
+FM ltmm1969/02 - Fistic Mystic.mp4 @0+full
+RS ltmm1969/03 - Rabbit Stew and Rabbits Too!.mp4 @0+full
+BB ltmm1969/05 - Bugged by a Bee.mp4 @0+full
+FF the-inspector-the-original-pink-panther-series/32 - French Fraud (1969).mp4 @0+full
+PR the-woody-woodpecker-and-friends-cartunes/Project Reject (1969).mp4 @0+full
+FF crop=950:720:164:0 (KIMCARTOON watermark in left pillarbox)
