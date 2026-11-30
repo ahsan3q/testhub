@@ -1,0 +1,8 @@
+SI 0766_Vista_Stock_Shots_Supermarket_Interior_and_Exterior_Stock_Shots_22_31_52_00/0766_Vista_Stock_Shots_Supermarket_Interior_and_Exterior_Stock_Shots_22_31_52_00_3mb.mp4 @0+870
+SS 0587_Vista_Stock_Shots_Stores_and_Shops_12_01_00_00/0587_Vista_Stock_Shots_Stores_and_Shops_12_01_00_00_3mb.mp4 @0+1290
+SM 0587_Vista_Stock_Shots_Supermarkets_Drug_Stores_and_Discount_Houses_12_22_38_00/0587_Vista_Stock_Shots_Supermarkets_Drug_Stores_and_Discount_Houses_12_22_38_00_3mb.mp4 @0+1600
+EC WhentheC1975/WhentheC1975.mp4 @0+837
+HM how_to_buy_meat_1/how_to_buy_meat_1.mp4 @0+1060
+MB 200691_Vista_Stock_Shots_Meat_Handling_Butcher/200691_Vista_Stock_Shots_Meat_Handling_Butcher_master.intros.mp4 @0+1880
+SW z242feezL3AyVJnPSYNN61lYkBZ2YS/tmpvx277f3_.mp4 @0+1684 (then crop=640:390:107:0 -> SW_crop.mp4)
+WB d2orLGXgTd4JOKYgb3lcdZqd8KiSmf (crop=640:390:107:0 -> WB_crop.mp4)
