@@ -1,0 +1,2 @@
+BB crop=640:385:107:0 (pillarbox + Periscope timecode)
+NT crop=iw:0.78ih:0:0.22ih (burned-in timecode at top)

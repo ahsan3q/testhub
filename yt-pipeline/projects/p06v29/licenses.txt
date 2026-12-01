@@ -1,0 +1,13 @@
+S1	File:Green and Black's dark chocolate bar 2.jpg	CC0	https://commons.wikimedia.org/wiki/File:Green_and_Black%27s_dark_chocolate_bar_2.jpg	<a href="//commons.wikimedia.org/wiki/User:Mx._Granger" title="User:Mx. Granger">Mx. Granger</a>
+S3	File:Rocky Mountain chocolates.jpg	CC0	https://commons.wikimedia.org/wiki/File:Rocky_Mountain_chocolates.jpg	<bdi><a href="https://www.wikidata.org/wiki/Q115464159" class="extiw" title="d:Q115464159"><span title="developer analys
+S4	File:Ruby Chocolate.jpg	CC BY-SA 4.0	https://commons.wikimedia.org/wiki/File:Ruby_Chocolate.jpg	<a href="//commons.wikimedia.org/wiki/User:Zacharie_Grossen" title="User:Zacharie Grossen">Zacharie Grossen</a>
+S6	File:Theobroma cacao flower 01.JPG	CC BY-SA 3.0	https://commons.wikimedia.org/wiki/File:Theobroma_cacao_flower_01.JPG	<div class="fn value">
+<a href="//commons.wikimedia.org/wiki/User:Llez" title="User:Llez">H. Zell</a></div>
+S7	File:Gianduiotti.jpg	Public domain	https://commons.wikimedia.org/wiki/File:Gianduiotti.jpg	<a href="//commons.wikimedia.org/w/index.php?title=User:Clop&amp;action=edit&amp;redlink=1" class="new" title="User:Clop
+S9	File:2023 Pralinki Jeżyki Coolki (2).jpg	CC BY-SA 4.0	https://commons.wikimedia.org/wiki/File:2023_Pralinki_Je%C5%BCyki_Coolki_(2).jpg	<a href="//commons.wikimedia.org/wiki/User:Jacek_Halicki" title="User:Jacek Halicki">Jacek Halicki</a>
+S10	File:Dried Cacao Pod Held in Hand.jpg	CC BY-SA 4.0	https://commons.wikimedia.org/wiki/File:Dried_Cacao_Pod_Held_in_Hand.jpg	<bdi><a href="https://en.wikipedia.org/wiki/en:Siarhei_Besarab" class="extiw" title="w:en:Siarhei Besarab"><span title="
+S12	File:Cocoa beans in cocoa pod at El Trapiche, Costa Rica.jpg	CC BY-SA 3.0	https://commons.wikimedia.org/wiki/File:Cocoa_beans_in_cocoa_pod_at_El_Trapiche,_Costa_Rica.jpg	<a href="//commons.wikimedia.org/wiki/User:Aude" title="User:Aude">Aude</a>
+S14	File:Champurrado thenewplace sf.jpg	CC BY 2.5	https://commons.wikimedia.org/wiki/File:Champurrado_thenewplace_sf.jpg	Tom White - <a href="https://en.wikipedia.org/wiki/User:Toboris" class="extiw" title="wikipedia:User:Toboris">Toboris</a
+S15	File:Modica AnticaDolceriaBonajuto 010 0334.jpg	CC BY-SA 4.0	https://commons.wikimedia.org/wiki/File:Modica_AnticaDolceriaBonajuto_010_0334.jpg	<a href="//commons.wikimedia.org/wiki/User:Ludvig14" title="User:Ludvig14">Ludvig14</a>
+S17	File:Semi-sweet chocolate chips.jpg	CC BY-SA 2.5	https://commons.wikimedia.org/wiki/File:Semi-sweet_chocolate_chips.jpg	<a href="//commons.wikimedia.org/wiki/User:Editor_at_Large" title="User:Editor at Large">Editor at Large</a>
+S18	File:Cocoa butter p1410148.JPG	CC BY-SA 3.0	https://commons.wikimedia.org/wiki/File:Cocoa_butter_p1410148.JPG	David Monniaux
