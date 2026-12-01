@@ -1,0 +1,5 @@
+MR crop=640:400:0:0 (tvdays.com watermark)
+RJ crop=640:376:107:0 (pillarbox + Periscope timecode/logo)
+UB crop=640:376:107:0 (pillarbox + Periscope timecode/logo)
+RP crop=640:376:107:0 (pillarbox + Periscope timecode/logo)
+HK crop=640:376:107:0 (pillarbox + Periscope timecode/logo)
