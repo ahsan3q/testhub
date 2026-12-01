@@ -1,0 +1,9 @@
+DD Designfo1956
+DI DriveInIntermission7
+DJ Drive-inIntermission23
+SW 1959ChevroletStationWagon
+SX 1958chevroletWagon
+TX dmbb10108
+TY dmbb40002
+GS SHGreenStamps1962
+G3 1963SHGreenStampsAd7
