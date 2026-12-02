@@ -1,0 +1,91 @@
+import json
+L = "EL PEQUEÑO REY · 1930"
+S = [
+ dict(src=["JH@20-90", "RG@20-90"], label=L, cap="",
+      txt="Era bajito, gordo, con barba, bigote, corona y un manto de terciopelo. Era tan ancho como alto. Gobernaba un reino entero, pero lo único que de verdad le interesaba era divertirse. Y en casi cuarenta y cinco años de historietas, nunca dijo una sola palabra. Se llamaba El Pequeño Rey, The Little King, y hoy casi nadie lo recuerda."),
+ dict(src=["JG@30-100", "AA@35-100"], label=L, cap="10 DATOS INCREÍBLES",
+      txt="Hoy te cuento diez datos increíbles sobre El Pequeño Rey. Vas a conocer la revista donde nació, el primer trabajo de su creador, la historieta falsa que tuvo que inventar para no romper un contrato, el estudio en crisis que lo llevó al cine, la protesta de su propio autor, la única vez que habló y su encuentro con Betty Boop."),
+ dict(src=["FN@40-110", "MA@35-100"], label="OTTO SOGLOW", cap="UN POCO DE CONTEXTO",
+      txt="Primero, un poco de contexto. Las caricaturas que ves en este video las hizo en 1933 y 1934 el estudio Van Beuren, de Nueva York, el mismo de los otros Tom y Jerry, de los que ya te hablamos en este canal. Están en blanco y negro, casi no tienen diálogos y son una rareza: solo existen diez cortos del Pequeño Rey hechos por ese estudio."),
+
+ dict(src=["JG@110-180", "RG@90-160"], label="OTTO SOGLOW", cap="EL ESTUDIO VAN BEUREN",
+      txt="El estudio lo dirigía el productor Amedee J. Van Beuren. En 1928 había entrado como socio en el estudio de Paul Terry, el creador del granjero Al Falfa, del que te hablamos en el video anterior. Después se separaron, y Van Beuren se quedó con su propio estudio de animación, que distribuía sus películas a través de Pathé y, más tarde, de RKO. Y siempre buscaba lo mismo: un personaje estrella."),
+ dict(src=["JH@100-170", "JG@110-180"], label="NACIÓ EN UNA REVISTA", cap="#10",
+      txt="Número diez. Nació en una revista elegante. El Pequeño Rey apareció por primera vez el siete de junio de 1930 en The New Yorker, una de las revistas más prestigiosas de Estados Unidos. Muy pronto se notó que podía convertirse en una tira cómica de éxito, y así fue: la historieta duró desde 1930 hasta 1975."),
+ dict(src=["RG@90-160", "AA@100-170"], label="NACIÓ EN UNA REVISTA", cap="UN REY QUE JUEGA",
+      txt="¿Cómo era este rey? Era un tipo infantil y alegre, que vivía para divertirse. El último cuadro de la historieta solía mostrar a Su Majestad dedicado a algún pasatiempo, jugando como niño o coqueteando con alguna mujer bonita, en lugar de cumplir con sus deberes oficiales. En las caricaturas pasa lo mismo: lo verás en barcos, circos, cárceles y museos, nunca en su trono."),
+
+ dict(src=["CN@30-100", "JH@100-170"], label="NACIÓ EN UNA REVISTA", cap="LIBROS Y REVISTAS",
+      txt="El éxito fue tan rápido que en 1933, antes de llegar a los periódicos de todo el país, el rey ya tenía su propio libro, publicado por la editorial Farrar y Rinehart, y aparecía en revistas de historietas. Mucho después, en 2012, la colección The Library of American Comics publicó una recopilación con un título perfecto: Cartoon Monarch, el monarca de las caricaturas."),
+ dict(src=["FN@120-190", "JH@180-250"], label="EL REY MUDO", cap="#9",
+      txt="Número nueve. Nunca habla. La historieta casi no tiene diálogos: las historias se cuentan con imágenes y muy pocas palabras, como en una pantomima. El rey no dice nada, nunca. Y cuando el estudio Van Beuren lo llevó al cine, respetó esa regla: en los cortos de 1933 y 1934, el Pequeño Rey tampoco habla."),
+ dict(src=["MA@100-170", "MA@180-250"], label="EL REY MUDO", cap="MARCHING ALONG",
+      txt="Bueno, casi nunca. Hay una excepción: en Marching Along, de 1933, el rey dice una frase muy breve. Es la única vez que habla en toda la serie de Van Beuren. Las caricaturas del estudio ya eran así desde antes: muy visuales, con poco diálogo y algún efecto de sonido de vez en cuando, como las películas mudas."),
+
+ dict(src=["AA@170-240", "RG@200-260"], label="EL CREADOR", cap="#8",
+      txt="Número ocho. Su creador empezó pintando sonajeros. Se llamaba Otto Soglow, y nació el veintitrés de diciembre de 1900 en Yorkville, un barrio de Manhattan, en Nueva York, hijo de padres judíos alemanes. De adolescente tuvo varios trabajos, y hasta intentó, sin éxito, ser actor. Pero su primer trabajo fue pintar dibujos en sonajeros para bebés."),
+ dict(src=["JG@190-260", "FN@200-260"], label="EL CREADOR", cap="DE LA ESCUELA A LAS REVISTAS",
+      txt="Soglow estudió con el pintor John Sloan en la Liga de Estudiantes de Arte de Nueva York, y en 1919 le publicaron su primera caricatura. Durante los años veinte, sus dibujos aparecieron en revistas como Collier's, Judge, Life y The New Yorker. Ilustró más de treinta y cinco libros, e hizo cinco propios, entre ellos uno de 1934 con un título muy irónico: ¿No fue terrible la Depresión?"),
+
+ dict(src=["JH@260-330", "RG@270-340"], label="LA HISTORIETA FALSA", cap="#7",
+      txt="Número siete. Su autor tuvo que inventar una copia. El magnate de los periódicos William Randolph Hearst quería a toda costa llevar al Pequeño Rey a su agencia de tiras cómicas, King Features Syndicate. Pero había un problema: Soglow tenía un contrato con The New Yorker, y no podía llevarse a su personaje mientras ese contrato siguiera vigente."),
+ dict(src=["AA@250-320", "JG@270-340"], label="LA HISTORIETA FALSA", cap="EL EMBAJADOR",
+      txt="La solución fue curiosa. Mientras terminaba su contrato, Soglow dibujó para Hearst otra tira, The Ambassador, el embajador, entre 1933 y 1934. Era casi idéntica: mismo formato, mismo estilo y un protagonista muy parecido. Por eso, cuando el embajador dejó su lugar al rey, los lectores no podían estar seguros de si había llegado el Pequeño Rey o si el embajador simplemente se había quitado el disfraz."),
+ dict(src=["JG@350-420", "AA@35-100"], label="LA HISTORIETA FALSA", cap="REVISTA TIME",
+      txt="El cambio fue tan comentado que la revista Time le dedicó un artículo el diecisiete de septiembre de 1934, con un título muy apropiado: Old King, New Kingdom. Rey viejo, reino nuevo. Hearst había conseguido lo que quería, y el Pequeño Rey dejaba la revista elegante para entrar en los periódicos populares de todo Estados Unidos."),
+ dict(src=["MA@260-290", "CN@30-100"], label="LA HISTORIETA FALSA", cap="9 DE SEPTIEMBRE DE 1934",
+      txt="Una semana después de su última aparición en The New Yorker, el Pequeño Rey volvió como tira dominical de King Features, el nueve de septiembre de 1934. Y ahí se quedó durante más de cuatro décadas."),
+
+ dict(src=["FN@260-330", "JG@350-420"], label="UN ESTUDIO EN CRISIS", cap="#6",
+      txt="Número seis. Llegó al cine por culpa de una crisis. A mediados de 1933, RKO, la distribuidora del estudio Van Beuren, no estaba contenta con sus caricaturas, sobre todo con las de Tom y Jerry, que le parecían demasiado surrealistas y poco comerciales. Según el animador Mannie Davis, RKO puso como gerente a Hiram S. Brown Junior, al que apodaban Bunny, hijo de un ejecutivo de la compañía."),
+ dict(src=["JH@330-400", "RG@340-410"], label="UN ESTUDIO EN CRISIS", cap="EL ANUNCIO",
+      txt="El primero de septiembre de 1933, la revista Film Daily anunció que la serie de Tom y Jerry se cancelaba, y que la reemplazaría el popular personaje de historieta de Otto Soglow: el Pequeño Rey. Pero, en realidad, el estudio ya había empezado a adaptar sus historietas desde antes, con otro personaje."),
+ dict(src=["AA@320-360", "CN@100-160"], label="UN ESTUDIO EN CRISIS", cap="DESPIDOS",
+      txt="Y el ambiente en el estudio era tenso. El veintiuno de septiembre de 1933, Brown despidió a diez animadores y asistentes, de un equipo de noventa y seis. Entre ellos estaba Harry Bailey, uno de los animadores principales, que llevaba doce años en la compañía. La revista Film Daily expresó su sorpresa."),
+
+ dict(src=["FN@330-400", "MA@35-90"], label="EL CENTINELA LOUEY", cap="#5",
+      txt="Número cinco. Antes del rey, hubo un centinela. La primera adaptación de las historietas de Soglow fue A Dizzy Day, un día de locos, estrenada el cinco de mayo de 1933. Su protagonista era un personaje llamado Sentinel Louey, el centinela Louey. La crítica elogió su música, que era moderna y atrevida."),
+ dict(src=["JG@420-490", "JH@400-440"], label="EL CENTINELA LOUEY", cap="DEMASIADO RARA",
+      txt="Pero a Hiram Brown la caricatura le pareció demasiado excéntrica, y pidió cambios. El director musical, Gene Rodemich, quitó la música moderna y le dio al centinela una personalidad más suave. Así salió AM to PM, estrenada el veintiocho de julio de 1933. Brown seguía sin estar satisfecho, y presionó a Rodemich para que hiciera caricaturas menos extrañas y más fáciles de vender."),
+
+ dict(src=["FN@40-110", "FN@120-190"], label="EL AUTOR PROTESTÓ", cap="#4",
+      txt="Número cuatro. Su propio autor protestó. Gene Rodemich terminó por fin The Fatal Note, la nota fatal, estrenada el veintinueve de septiembre de 1933. Fue la primera caricatura del Pequeño Rey. Era una especie de opereta, al estilo de las Silly Symphonies que hacía Disney en esa misma época."),
+ dict(src=["FN@200-260", "FN@330-400"], label="EL AUTOR PROTESTÓ", cap="LA NOTA FATAL",
+      txt="Esta vez, la queja vino del propio Otto Soglow, que sintió que la caricatura no respetaba para nada el espíritu de sus historietas. Cansado de las quejas y de la presión cada vez mayor de Hiram Brown, Rodemich renunció a su puesto como director del estudio. Lo reemplazó George Stallings, cuyo nombre verás en los créditos de los cortos siguientes."),
+ dict(src=["FN@400-440", "JG@30-90"], label="EL AUTOR PROTESTÓ", cap="GEORGE STALLINGS",
+      txt="Los créditos de esas caricaturas muestran también otros nombres: la animación de Jim Tyer y la música de Winston Sharples. Y si te fijas en el final de cada corto, verás el sello de Van Beuren Corporation y el nombre de RKO Radio Pictures, la distribuidora."),
+
+ dict(src=["JH@20-90", "JG@110-180"], label="SOLO DIEZ CORTOS", cap="#3",
+      txt="Número tres. Solo hizo diez cortos con Van Beuren. Después de The Fatal Note vinieron Marching Along y On the Pan, en 1933, y Pals, en diciembre de ese año. En 1934 llegaron Jest of Honor, Jolly Good Felons, Sultan Pepper, A Royal Good Time y Art for Art's Sake. El último fue Cactus King, estrenado el ocho de junio de 1934."),
+ dict(src=["CN@100-160", "CN@250-320"], label="SOLO DIEZ CORTOS", cap="NUEVOS NOMBRES",
+      txt="Muchos de esos cortos cambiaron de nombre con los años. Una compañía llamada Official Films los vendía en copias para ver en casa, y les ponía títulos nuevos. Pals, por ejemplo, se convirtió en Christmas Night, noche de Navidad, y también en Christmas Up North. Es el corto que estás viendo ahora: el rey, Santa Claus y un árbol de Navidad."),
+ dict(src=["JH@20-90", "MA@35-100"], label="SOLO DIEZ CORTOS", cap="DICK AND LARRY",
+      txt="Official Films hizo lo mismo con otros personajes del estudio. A los Tom y Jerry humanos, por ejemplo, les cambió el nombre a Dick and Larry. Y On the Pan, de 1933, pasó a llamarse In Darkest Africa. Ese corto, por cierto, no aparece en este video. La mayoría de los cortos del rey los dirigieron Vernon Stallings y James Tyer."),
+ dict(src=["AA@100-170", "AA@250-320"], label="SOLO DIEZ CORTOS", cap="ART FOR ART'S SAKE",
+      txt="Y Art for Art's Sake, el arte por el arte, de 1934, tuvo una vida todavía más larga: además de las copias caseras, en los años setenta alguien lo volvió a dibujar a color. En este video lo ves en su versión original, en blanco y negro. Al final, el estudio no tuvo éxito con el rey, y tampoco con su siguiente apuesta, una serie con las voces de los comediantes de radio Amos 'n' Andy."),
+
+ dict(src=["RG@20-90", "RG@200-260"], label="SE ENCONTRÓ CON BETTY BOOP", cap="#2",
+      txt="Número dos. Se encontró con Betty Boop. En 1936, el Pequeño Rey apareció en una caricatura de otro estudio, el de los hermanos Fleischer: Betty Boop and the Little King, estrenada el treinta y uno de enero. Fue la única vez que Betty Boop y el rey aparecieron juntos, y la única caricatura de Fleischer y de Paramount con este personaje."),
+ dict(src=["RG@270-340", "JH@180-250"], label="SE ENCONTRÓ CON BETTY BOOP", cap="LA ÓPERA ABURRIDA",
+      txt="La historia: hay una función especial de ópera para el rey y la reina, pero al rey la música lo aburre enseguida. Se escapa a buscar otra diversión, y ve un anuncio de Betty Boop en un teatro de variedades. Después de algunos problemas para conseguir un pretzel, se sube el telón y empieza el espectáculo del viejo oeste de Betty, con trucos a caballo."),
+ dict(src=["RG@340-410", "MA@180-250"], label="SE ENCONTRÓ CON BETTY BOOP", cap="EL REY HABLA",
+      txt="El rey, encantado, sube al escenario a cantar y bailar con ella, justo cuando llega la reina, furiosa. Los reyes se van en el carruaje real, con Betty escondida en el guardabarros, tomada de la mano del rey. Y hay un detalle: en esa caricatura, el rey habla. Fue apenas la segunda vez, después de Marching Along."),
+
+ dict(src=["JG@190-260", "AA@170-240"], label="UN PREMIO Y UN FINAL", cap="#1",
+      txt="Y el número uno. Su autor ganó el premio más importante de su oficio. En 1966, la Sociedad Nacional de Caricaturistas de Estados Unidos le dio a Otto Soglow el premio Reuben, por El Pequeño Rey. En 1972 recibió además el premio Elzie Segar, que lleva el nombre del creador de Popeye. Soglow fue uno de los fundadores de esa sociedad, y fue su presidente entre 1953 y 1954."),
+ dict(src=["JH@260-330", "CN@320-390"], label="UN PREMIO Y UN FINAL", cap="PUBLICIDAD",
+      txt="El rey también trabajó en publicidad. Apareció en campañas de la compañía petrolera Standard Oil de Indiana, y en 1955, en anuncios de Royal Pudding, unos postres en polvo. Para entonces, el personaje ya llevaba más de veinte años en los periódicos, y seguía igual de callado."),
+ dict(src=["FN@40-110", "AA@250-320"], label="UN PREMIO Y UN FINAL", cap="EL REY DE LOS ANUNCIOS",
+      txt="La tira era lo que en inglés se llama gag-a-day: un chiste completo en cada entrega, contado casi sin palabras. Y su autor nunca se alejó de Nueva York, la ciudad donde nació. Con su esposa, Annie, tuvo una hija, Tona. Murió en esa ciudad, y está enterrado en el cementerio Ferncliff."),
+ dict(src=["RG@90-160", "MA@100-170"], label="UN PREMIO Y UN FINAL", cap="20 DE JULIO DE 1975",
+      txt="La historieta terminó cuando terminó la vida de su autor. Otto Soglow murió en Nueva York el tres de abril de 1975, y la última tira del Pequeño Rey se publicó el veinte de julio de ese año. Cuarenta y cinco años después de su primera aparición, el rey bajito y silencioso se despidió de los periódicos."),
+ dict(src=["AA@320-360", "JG@420-490"], label="UN PREMIO Y UN FINAL", cap="DOMINIO PÚBLICO",
+      txt="¿Y qué pasó con las caricaturas? El estudio Van Beuren dejó de hacer caricaturas en 1936, cuando RKO prefirió distribuir las de Walt Disney. Con los años, su biblioteca de películas pasó por varias distribuidoras de cine y televisión, y terminó en el dominio público. Hoy, todos los cortos del Pequeño Rey se han publicado en DVD y Blu-ray por Thunderbean Animation."),
+
+ dict(src=["JG@30-100", "CN@320-390"], label="UN PREMIO Y UN FINAL", cap="EL ÚLTIMO INTENTO",
+      txt="Antes de cerrar, Van Beuren hizo un último intento por competir con Disney: contrató al director Burt Gillett y al animador Tom Palmer, que venían del estudio de Walt Disney, para hacer una serie de caricaturas a color, Rainbow Parade. Ahí aparecieron Félix el Gato y Molly Moo-Cow. Fueron bien recibidas, pero la prosperidad duró poco."),
+ dict(src=["CN@390-440", "RG@20-90"], label=L, cap="",
+      txt="Esos fueron diez datos increíbles sobre El Pequeño Rey. Un personaje que nació en una revista elegante, que nunca hablaba, cuyo autor empezó pintando sonajeros, que tuvo una copia llamada El Embajador, que llegó al cine en plena crisis, que su propio creador criticó y que un día escapó de la ópera para bailar con Betty Boop. ¿Lo conocías? Cuéntanos en los comentarios. Y suscríbete, porque en este canal hay muchos más personajes olvidados esperando su historia."),
+]
+json.dump(S, open("script.json", "w"), ensure_ascii=False, indent=1)
+print(len(S), sum(len(s["txt"].split()) for s in S))
