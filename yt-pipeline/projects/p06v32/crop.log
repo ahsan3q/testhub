@@ -1,0 +1,3 @@
+MX crop=480:290:80:0 (pillarbox + Periscope timecode)
+MV crop=640:385:102:0 (pillarbox + Periscope timecode)
+MS crop=640:385:107:0 (pillarbox + Periscope timecode)
