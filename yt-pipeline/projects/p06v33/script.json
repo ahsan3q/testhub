@@ -1,0 +1,407 @@
+[
+ {
+  "src": [
+   "MS@100-190",
+   "DP@100-190"
+  ],
+  "label": "TODAS LAS SOPAS",
+  "cap": "",
+  "txt": "Hay sopas que se comen heladas en pleno verano, sopas que tardan horas en hervir, sopas que nacieron en barcos de pescadores y sopas que se venden en latas en todo el mundo. Algunas son comida de todos los días y otras se sirven solo en fiestas. Hoy vamos a recorrer todos los tipos de sopas, explicados."
+ },
+ {
+  "src": [
+   "JF@100-190",
+   "AW@100-190"
+  ],
+  "label": "TODAS LAS SOPAS",
+  "cap": "",
+  "txt": "Lo que vas a ver son películas reales de otras épocas: cocinas de los años cuarenta y cincuenta, mercados y hogares de Japón, México y Nueva York, y comerciales de entonces, junto con fotografías libres de Wikimedia Commons. Pero primero, una pregunta sencilla: ¿qué es una sopa?"
+ },
+ {
+  "src": [
+   "MS@190-280",
+   "DP@190-280"
+  ],
+  "label": "¿QUÉ ES UNA SOPA?",
+  "cap": "",
+  "txt": "Según el Oxford Companion to Food, sopa es el término general para los platos salados y líquidos, e incluye al caldo, la crema, el consomé y muchos más. Se sirve casi siempre caliente, aunque a veces fría, y se hace cocinando carne o verduras en caldo, leche o agua. Su consistencia va de muy ligera a tan espesa que casi es un guiso."
+ },
+ {
+  "src": [
+   "DP@280-370",
+   "MS@280-370"
+  ],
+  "label": "¿QUÉ ES UNA SOPA?",
+  "cap": "PAN REMOJADO",
+  "txt": "La palabra tiene una historia curiosa. Viene de una raíz germánica relacionada con remojar, y pasó al francés antiguo como un pedazo de pan remojado en líquido, y después, como el caldo que se vertía sobre el pan. Por eso la unión del pan y la sopa sigue viva: en los crutones, y en el pan con queso que flota en la sopa de cebolla francesa."
+ },
+ {
+  "src": [
+   "AW@190-280",
+   "JF@190-280"
+  ],
+  "label": "¿QUÉ ES UNA SOPA?",
+  "cap": "DESDE LA PREHISTORIA",
+  "txt": "Algunos autores fechan la sopa en el Paleolítico superior, hace entre cincuenta mil y doce mil años, y algunos arqueólogos creen que los primeros humanos hervían líquidos en pieles y cestas impermeables. Según un estudio del académico Garritt Van Dyk, la primera sopa pudo hacerla el hombre de Neandertal, hirviendo huesos y bebiendo el caldo."
+ },
+ {
+  "src": [
+   "S1@0-29",
+   "TM@100-160"
+  ],
+  "label": "GAZPACHO",
+  "cap": "ANDALUCÍA",
+  "txt": "Empecemos por una sopa fría: el gazpacho, una sopa y bebida de verduras crudas licuadas, originaria del sur de la península ibérica. Se come mucho en España y Portugal, sobre todo en verano, porque es fresca. La mayoría lleva pan duro, tomate, pepino, pimiento, ajo, aceite de oliva, vinagre de vino, agua y sal."
+ },
+ {
+  "src": [
+   "TM@160-250",
+   "AW@280-370"
+  ],
+  "label": "GAZPACHO",
+  "cap": "EL TOMATE LLEGÓ DESPUÉS",
+  "txt": "Pero el gazpacho original no era rojo. Se hacía con pan duro, ajo, aceite, sal y vinagre, parecido al ajoblanco. El gazpacho rojo nació en el siglo diecinueve, cuando se le agregó tomate. Tradicionalmente se machacaba en un mortero, y antes de la refrigeración se dejaba en una olla de barro sin esmaltar para que se enfriara."
+ },
+ {
+  "src": [
+   "TM@250-300",
+   "AW@340-400"
+  ],
+  "label": "GAZPACHO",
+  "cap": "SUS PRIMOS",
+  "txt": "El gazpacho tiene parientes cercanos, como el ajoblanco, el salmorejo, la pipirrana o la porra antequerana, que se parece más a una sopa de pan. Y hoy existen versiones modernas con aguacate, pepino, perejil, fresas, sandía, uvas, caldo de carne o mariscos, en lugar del tomate y el pan."
+ },
+ {
+  "src": [
+   "S2@0-29",
+   "AW@370-430"
+  ],
+  "label": "MINESTRONE",
+  "cap": "ITALIA",
+  "txt": "El minestrone es una sopa espesa de verduras de origen italiano: cebolla, zanahoria, apio, papa, col, tomate, calabacita y, muchas veces, frijoles, garbanzos o habas, y a veces pasta o arroz. Tradicionalmente se hace sin carne, pero no tiene una receta fija, y cambia mucho de una región a otra y de una estación a otra."
+ },
+ {
+  "src": [
+   "AW@430-520",
+   "DP@370-460"
+  ],
+  "label": "MINESTRONE",
+  "cap": "LA GRAN SOPA",
+  "txt": "Su nombre es el aumentativo de minestra, sopa, que viene de minestrare, servir. En italiano moderno hay tres palabras para la sopa: zuppa, para la sopa de tomate o de pescado; minestra, para una sopa más sustanciosa; y minestrone, una sopa muy grande y abundante, aunque hoy el nombre se asocia con este plato."
+ },
+ {
+  "src": [
+   "DP@460-520",
+   "AW@520-580"
+  ],
+  "label": "MINESTRONE",
+  "cap": "LA COMIDA DE ROMA",
+  "txt": "Sus raíces son muy antiguas. Antes de que Roma creciera, la dieta local era vegetariana por necesidad: cebolla, lentejas, col, ajo, habas, hongos, zanahoria, espárragos y nabos. El plato principal era la pulte, una papilla sencilla de harina de espelta cocida en agua con sal, a la que se le agregaban las verduras que hubiera."
+ },
+ {
+  "src": [
+   "S3@0-29",
+   "DP@460-520"
+  ],
+  "label": "SOPA DE CEBOLLA",
+  "cap": "FRANCIA",
+  "txt": "La sopa de cebolla francesa lleva cebollas salteadas y cocidas en caldo de carne, y se sirve gratinada, con crutones o un pan cubierto de queso flotando encima. Las sopas de cebolla se conocen en Francia desde la Edad Media, pero la versión que conocemos hoy es de mediados del siglo diecinueve."
+ },
+ {
+  "src": [
+   "DP@520-610",
+   "MS@370-460"
+  ],
+  "label": "SOPA DE CEBOLLA",
+  "cap": "LES HALLES",
+  "txt": "Nació en Les Halles, el gran mercado de comida y flores de París, donde los restaurantes la servían con mucho queso rallado, gratinada bajo el fuego. El queso suele ser gruyère, comté o emmental. Y llegó a Estados Unidos en 1861, en el restaurante de Henri Mouquin en Nueva York."
+ },
+ {
+  "src": [
+   "DP@610-700",
+   "AW@520-610"
+  ],
+  "label": "SOPA DE CEBOLLA",
+  "cap": "UN REY EN UNA POSADA",
+  "txt": "Hay también una leyenda que cuenta Alejandro Dumas: la sopa de cebolla llegó a la corte de Versalles en el siglo dieciocho, después de que el rey Estanislao de Polonia, suegro de Luis quince, la probó en una posada e insistió en aprender la receta. Y en el París de la década de 1810 hubo un club de cenas cuyos veinte miembros empezaban cada reunión con sopa de cebolla."
+ },
+ {
+  "src": [
+   "S7@0-29",
+   "DP@700-760"
+  ],
+  "label": "BORSCHT",
+  "cap": "UCRANIA",
+  "txt": "El borscht es una sopa agria hecha con caldo de carne, verduras y condimentos, común en Europa del Este. La versión más famosa es la de Ucrania, con betabel, que le da su color rojo intenso. Además del betabel suele llevar col, zanahoria, cebolla, papa y tomate, y se sirve con crema agria o smetana."
+ },
+ {
+  "src": [
+   "DP@760-850",
+   "MS@460-550"
+  ],
+  "label": "BORSCHT",
+  "cap": "UNA PLANTA SILVESTRE",
+  "txt": "Su nombre viene de una planta: el borscht antiguo se cocinaba con tallos y hojas fermentadas de la branca ursina, una hierba de los prados húmedos. Hay borscht verde de acedera, borscht blanco de centeno y borscht de col. Y en 2022, la UNESCO reconoció la cultura de la cocina del borscht ucraniano como patrimonio que necesita salvaguardia urgente."
+ },
+ {
+  "src": [
+   "AW@580-670",
+   "DP@850-890"
+  ],
+  "label": "BORSCHT",
+  "cap": "DE VIAJE POR EL MUNDO",
+  "txt": "Su popularidad se extendió por Europa del Este y, con la migración desde el Imperio ruso, llegó a otros continentes. En Norteamérica, el borscht se asocia a menudo con los judíos o con los menonitas, los grupos que lo trajeron primero desde Europa. Puede llevar carne o pescado, o ser vegetariano, y se sirve caliente o frío."
+ },
+ {
+  "src": [
+   "NE@100-160",
+   "MS@370-460"
+  ],
+  "label": "GULASH",
+  "cap": "HUNGRÍA",
+  "txt": "El gulash es un plato de carne y verduras sazonado con pimentón, originario de Hungría, y uno de sus platos nacionales. Su origen se remonta hasta el siglo diez, a los guisos de los pastores húngaros. Su nombre viene de gulyás, que en húngaro significa pastor de ganado, y en Hungría hoy el gulyás se conoce como sopa."
+ },
+ {
+  "src": [
+   "NE@160-250",
+   "DP@100-150"
+  ],
+  "label": "GULASH",
+  "cap": "SIN PIMENTÓN",
+  "txt": "Curiosamente, las primeras versiones no llevaban pimentón, porque el chile no llegó a Europa hasta el siglo dieciséis. Desde la Edad Media hasta el siglo diecinueve, las llanuras de la Puszta tenían enormes manadas de ganado que se vendían en mercados de Viena, Núremberg y Venecia, y los pastores cocinaban en el camino a las vacas sacrificadas."
+ },
+ {
+  "src": [
+   "S16@0-29",
+   "NE@250-310"
+  ],
+  "label": "BOUILLABAISSE",
+  "cap": "MARSELLA",
+  "txt": "La bouillabaisse es una sopa de pescado tradicional de Marsella. Su nombre une dos verbos provenzales: hervir y bajar el fuego. Al principio era un plato de los pescadores de Marsella, que usaban pescados de roca llenos de espinas que no podían vender a los restaurantes ni en los mercados."
+ },
+ {
+  "src": [
+   "NE@310-400",
+   "NE@400-490"
+  ],
+  "label": "BOUILLABAISSE",
+  "cap": "LA ROUILLE",
+  "txt": "Lleva al menos tres tipos de pescado, como el rascacio rojo, el rubio y el congrio, y a veces mariscos. Se sirve con rouille, una mayonesa de aceite de oliva, ajo, azafrán y pimienta de cayena, sobre pan tostado. En Marsella primero se sirve el caldo en un plato hondo, y después el pescado aparte, en una gran fuente."
+ },
+ {
+  "src": [
+   "S9@0-29",
+   "NE@490-550"
+  ],
+  "label": "CLAM CHOWDER",
+  "cap": "BLANCO, ROJO Y CLARO",
+  "txt": "Cruzamos el Atlántico. El clam chowder es una sopa de almejas del noreste de Estados Unidos, con papas, tocino salado y cebolla, y se sirve con galletas saladas. Hay tres versiones famosas: la de Nueva Inglaterra, blanca, con leche o crema; la de Manhattan, roja, con tomate; y la de Rhode Island, clara, sin ninguna de las dos."
+ },
+ {
+  "src": [
+   "NE@550-640",
+   "NE@640-730"
+  ],
+  "label": "CLAM CHOWDER",
+  "cap": "NUEVA INGLATERRA",
+  "txt": "Los primeros chowders documentados no llevaban leche, y se espesaban con galletas o pan duro. La primera receta del chowder de Manhattan, con tomate y sin leche, se publicó antes de 1919, y el nombre aparece en 1934. Lo que ves es Nueva Inglaterra en una película de 1938."
+ },
+ {
+  "src": [
+   "NE@730-790",
+   "MS@370-460"
+  ],
+  "label": "GUMBO",
+  "cap": "LUISIANA",
+  "txt": "El gumbo es el plato oficial de Luisiana. Lleva un caldo de sabor intenso, carne o mariscos, un espesante y la llamada santísima trinidad criolla: apio, pimiento y cebolla. En Nueva Orleans se prefiere con un roux oscuro, casi color chocolate, y se sirve con arroz. Hierve por lo menos tres horas."
+ },
+ {
+  "src": [
+   "NE@790-880",
+   "AW@610-700"
+  ],
+  "label": "GUMBO",
+  "cap": "QUIMBOMBÓ Y FILÉ",
+  "txt": "Mezcla tradiciones de África, Francia, Alemania, España y del pueblo choctaw, y se describió por primera vez en 1802. Su nombre probablemente viene de África: en bambara, gombo significa quimbombó, la okra. Y el filé, polvo de hojas secas de sasafrás, lo usaba el pueblo choctaw para espesar sus sopas."
+ },
+ {
+  "src": [
+   "CS@5-30",
+   "MS@550-640"
+  ],
+  "label": "LA SOPA DE LATA",
+  "cap": "CAMPBELL’S, 1897",
+  "txt": "Y en Estados Unidos, la sopa también se volvió industria. En 1897 la compañía Campbell’s presentó las sopas condensadas en lata, que se diluían con agua para obtener el doble de volumen. La sopa de tomate no era popular ni en Estados Unidos ni en Gran Bretaña hasta que Campbell’s empezó a venderla."
+ },
+ {
+  "src": [
+   "CS@30-62",
+   "MS@640-730"
+  ],
+  "label": "LA SOPA DE LATA",
+  "cap": "EL ESTANTE MÁGICO",
+  "txt": "En los años sesenta, las sopas condensadas ya estaban en casi todas las casas de clase media de Estados Unidos, como comida práctica. Lo que ves es un comercial de 1961 y una película de la época, The Magic Shelf, el estante mágico, una película de cocina de 1952 de la propia compañía Campbell’s, que muestra todas las recetas que se podían inventar con sus sopas."
+ },
+ {
+  "src": [
+   "S18@0-29",
+   "MS@730-790"
+  ],
+  "label": "SOPA DE POLLO",
+  "cap": "LA SOPA DE LA ABUELA",
+  "txt": "La sopa de pollo es quizá la más universal. Es un caldo claro con trozos de pollo o verduras, y a veces fideos, pasta, bolas de masa, papa, arroz o cebada. Se considera una comida reconfortante. Las sopas de pollo se cocinaban en Asia oriental hace más de cinco mil años, y se consideraban terapéuticas en el Egipto de los faraones, en Roma, en Persia y en el antiguo Israel."
+ },
+ {
+  "src": [
+   "MS@790-880",
+   "DP@150-240"
+  ],
+  "label": "SOPA DE POLLO",
+  "cap": "",
+  "txt": "La sopa de pollo estadounidense moderna, con zanahoria, cebolla, poro y apio, era un plato básico del norte de Europa y la llevaron los inmigrantes. Cuando lleva fideos se llama chicken noodle soup. Y para hacerla bien, se lleva a hervor despacio y luego se cocina tapada, a fuego muy bajo, de una a tres horas."
+ },
+ {
+  "src": [
+   "S6@0-29",
+   "JF@280-340"
+  ],
+  "label": "SOPA DE MISO",
+  "cap": "JAPÓN",
+  "txt": "Ahora vamos a Japón. La sopa de miso es miso disuelto en dashi, un caldo que puede ser de sardinitas secas, alga kombu, katsuobushi, que son hojuelas de bonito seco y ahumado, o setas shiitake secas. Puede llevar alga wakame, tofu, cebollín o setas, y es una de las dos sopas básicas de la cocina japonesa."
+ },
+ {
+  "src": [
+   "JF@340-430",
+   "JF@430-520"
+  ],
+  "label": "SOPA DE MISO",
+  "cap": "TODOS LOS DÍAS",
+  "txt": "Más del ochenta por ciento de la producción anual de miso en Japón se usa en sopa de miso, y el setenta y cinco por ciento de los japoneses la toman por lo menos una vez al día. Se sirve con arroz y otros platos, y se dice que es el desayuno tradicional en casa y el final tradicional de un banquete formal."
+ },
+ {
+  "src": [
+   "S5@0-29",
+   "JF@520-580"
+  ],
+  "label": "RAMEN",
+  "cap": "YOKOHAMA",
+  "txt": "El ramen es un plato de fideos de origen chino y japonés, en caldo caliente de soya o de miso, con alga nori, brotes de bambú fermentados y cebollín. Sus orígenes están en el barrio chino de Yokohama a finales del siglo diecinueve, y la primera tienda especializada en ramen la fundó Kan’ichi Ozaki en 1910, en Asakusa, Tokio."
+ },
+ {
+  "src": [
+   "JF@580-670",
+   "JF@670-760"
+  ],
+  "label": "RAMEN",
+  "cap": "MOMOFUKU ANDO, 1958",
+  "txt": "Pero no se volvió popular en todo Japón hasta después de la Segunda Guerra Mundial. Y en 1958 Momofuku Ando inventó los fideos instantáneos, el Chikin Ramen de Nissin. Hoy cada región tiene su versión: el ramen de miso de Sapporo, el de sal de Hakodate y el caldo cremoso de hueso de cerdo, tonkotsu, de Hakata."
+ },
+ {
+  "src": [
+   "S4@0-29",
+   "JF@760-820"
+  ],
+  "label": "PHO",
+  "cap": "VIETNAM",
+  "txt": "El pho es una sopa vietnamita de caldo, fideos de arroz, hierbas y carne, casi siempre de res. Apareció por escrito a principios del siglo veinte, en el norte de Vietnam, y su forma moderna surgió entre 1900 y 1907 en la provincia de Nam Định. Su origen exacto se sigue debatiendo, con influencias francesas y chinas."
+ },
+ {
+  "src": [
+   "JF@820-895",
+   "AW@640-722"
+  ],
+  "label": "PHO",
+  "cap": "EL DÍA DEL PHO",
+  "txt": "El pho de Hanói y el de Saigón son distintos en el ancho del fideo, lo dulce del caldo y las hierbas: el del sur se sirve con albahaca y germinado de soya. Después de la guerra de Vietnam, los refugiados lo llevaron a todo el mundo. Y en 2017 Vietnam declaró el 12 de diciembre como el Día del Pho."
+ },
+ {
+  "src": [
+   "S15@0-29",
+   "AW@100-160"
+  ],
+  "label": "TOM YUM",
+  "cap": "TAILANDIA",
+  "txt": "El tom yum es una familia de sopas tailandesas agrias y picantes. Tom significa hervir, y yam, mezclado. Se perfuma con hierba limón, hojas de lima kaffir, galanga y chiles, que se machacan y se hierven para sacarles el sabor. Las más populares son el tom yum cremoso y el tom yum claro, con camarones, cerdo, pollo o mariscos."
+ },
+ {
+  "src": [
+   "S10@0-29",
+   "TM@250-310"
+  ],
+  "label": "POZOLE",
+  "cap": "MÉXICO",
+  "txt": "Y llegamos a México. El pozole es una sopa de maíz pozolero, con carne de pollo o de cerdo, y se adorna con lechuga o col, chile, cebolla, rábano, aguacate y limón. Se conoce en Mesoamérica desde antes de la llegada de los españoles, y lo menciona el Códice Florentino de Sahagún, del siglo dieciséis."
+ },
+ {
+  "src": [
+   "TM@310-400",
+   "TM@400-490"
+  ],
+  "label": "POZOLE",
+  "cap": "BLANCO, VERDE Y ROJO",
+  "txt": "Hay tres tipos principales: el blanco, sin salsa; el verde, con salsa de tomatillo, epazote, cilantro, chiles verdes o pepitas; y el rojo, con chiles secos como guajillo o ancho. Como el maíz era sagrado para los mexicas, el pozole se comía en ocasiones especiales, y en México se acostumbra servirlo en las fiestas y en la noche de Año Nuevo."
+ },
+ {
+  "src": [
+   "S11@0-29",
+   "TM@490-550"
+  ],
+  "label": "SOPA DE TORTILLA",
+  "cap": "CIUDAD DE MÉXICO",
+  "txt": "La sopa de tortilla es muy común en la Ciudad de México, aunque su origen exacto se desconoce. Lleva tortillas de maíz cortadas en tiras y fritas, sumergidas en un caldo de tomate, ajo, cebolla y epazote. Se sirve con chile pasilla, chicharrón, aguacate, queso panela, limón y crema."
+ },
+ {
+  "src": [
+   "S12@0-29",
+   "TM@550-610"
+  ],
+  "label": "AJIACO",
+  "cap": "BOGOTÁ",
+  "txt": "Bajamos a Sudamérica. El ajiaco se come en Colombia, Cuba y Perú. En Bogotá, el ajiaco santafereño se hace con pollo, tres variedades de papa y una hierba llamada guasca. Se adorna con alcaparras, aguacate, mazorca o crema. En Cuba se prepara como guiso, y su nombre podría venir de ají, la palabra taína para el chile."
+ },
+ {
+  "src": [
+   "S13@0-29",
+   "TM@610-670"
+  ],
+  "label": "SANCOCHO",
+  "cap": "EL CARIBE",
+  "txt": "El sancocho, del verbo sancochar, que significa cocer a medias, es un guiso caldoso del Caribe y de América Latina, con trozos grandes de carne, tubérculos y verduras. Es plato nacional en varios países. En Panamá se llama sancocho de gallina, y lleva pollo, ñame y culantro, que le da su sabor y su tono verdoso."
+ },
+ {
+  "src": [
+   "TM@670-760",
+   "TM@760-850"
+  ],
+  "label": "SANCOCHO",
+  "cap": "CON ARROZ BLANCO",
+  "txt": "En Colombia se hace con muchas carnes, como pollo, gallina, costilla de cerdo o de res, pescado o cola de res, con plátano, papa, yuca y mazorca, según la región. Se sirve con aguacate y un plato de arroz blanco, que muchos meten en el caldo con cada cucharada."
+ },
+ {
+  "src": [
+   "MS@730-800",
+   "JF@100-190"
+  ],
+  "label": "TODAS LAS SOPAS",
+  "cap": "UNA SOPA PARA CADA LUGAR",
+  "txt": "Gazpacho, minestrone, sopa de cebolla, borscht, gulash, bouillabaisse, clam chowder, gumbo, la sopa de lata, la sopa de pollo, el miso, el ramen, el pho, el tom yum, el pozole, la sopa de tortilla, el ajiaco y el sancocho. En casi cada rincón del mundo hay una olla hirviendo con algo dentro."
+ },
+ {
+  "src": [
+   "DP@800-890",
+   "AW@280-340"
+  ],
+  "label": "TODAS LAS SOPAS",
+  "cap": "",
+  "txt": "Y en tiempos difíciles, la sopa ha sido el alimento principal de los pobres en muchos lugares: los comedores populares, en inglés soup kitchens, han dado de comer a los hambrientos. Por eso la sopa se ha servido igual en banquetes que en las casas más humildes."
+ },
+ {
+  "src": [
+   "TM@850-891",
+   "MS@100-160"
+  ],
+  "label": "TODAS LAS SOPAS",
+  "cap": "",
+  "txt": "¿Cuál es tu sopa favorita? ¿Cuál te preparaba tu mamá o tu abuela cuando estabas enfermo? Cuéntanos en los comentarios. Y si te gustó este recorrido por todos los tipos de sopas, suscríbete para no perderte el próximo."
+ }
+]
