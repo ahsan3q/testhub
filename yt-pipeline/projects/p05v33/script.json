@@ -1,0 +1,317 @@
+[
+ {
+  "src": [
+   "HQ@20-110",
+   "SR@40-125"
+  ],
+  "label": "LA ESCUELA DE LOS AÑOS 50",
+  "cap": "",
+  "txt": "Imagina un salón de clases de los años cincuenta: pupitres de madera en filas perfectas, un pizarrón al frente, una maestra con el gis en la mano y hojas recién impresas que olían a alcohol. Así era la escuela en Estados Unidos para millones de niños. Hoy vamos a recordar doce cosas de aquellas escuelas que ya desaparecieron o que cambiaron para siempre."
+ },
+ {
+  "src": [
+   "LM@35-120",
+   "LG@20-110"
+  ],
+  "label": "LA ESCUELA DE LOS AÑOS 50",
+  "cap": "PELÍCULAS DE LA ÉPOCA",
+  "txt": "Casi todo lo que vas a ver son películas reales de la época, de las que se proyectaban en los mismos salones: cortos sobre cómo portarse en el comedor, cómo guardar silencio en clase o cómo respetar las reglas de la escuela. Hoy parecen ingenuas, pero son una ventana a cómo se educaba a toda una generación."
+ },
+ {
+  "src": [
+   "DC@95-170",
+   "DC@170-250"
+  ],
+  "label": "#1 AGÁCHATE Y CÚBRETE",
+  "cap": "DUCK AND COVER, 1952",
+  "txt": "Número uno: los simulacros de agacharse y cubrirse. En 1949 la Unión Soviética probó su primer artefacto nuclear, y Estados Unidos dejó de ser el único país con la bomba. Muy pronto, los ejercicios de agacharse y cubrirse se volvieron parte de los simulacros de defensa civil que practicaba todo el mundo, desde los niños hasta los ancianos."
+ },
+ {
+  "src": [
+   "DC@5-50",
+   "DC@250-330"
+  ],
+  "label": "#1 AGÁCHATE Y CÚBRETE",
+  "cap": "BERT LA TORTUGA",
+  "txt": "Para los niños se hizo una película: Duck and Cover. La financió la Administración Federal de Defensa Civil, y se estrenó en enero de 1952. Empieza con una caricatura de Bert, una tortuga que se mete en su caparazón cuando un mono le explota un petardo, y Bert queda sin un rasguño. Luego pasa a escenas reales con niños de Nueva York."
+ },
+ {
+  "src": [
+   "DC@330-430",
+   "DC@430-550"
+  ],
+  "label": "#1 AGÁCHATE Y CÚBRETE",
+  "cap": "CUANDO VEAS EL DESTELLO",
+  "txt": "El narrador explicaba qué hacer cuando vieran el destello de una bomba atómica: agacharse, meterse debajo del pupitre, cubrirse y buscar la protección de una pared. Según la Biblioteca del Congreso, la vieron millones de escolares en los años cincuenta. En 2004 fue elegida para el Registro Nacional de Cine, y hoy es de dominio público."
+ },
+ {
+  "src": [
+   "LG@110-200",
+   "HQ@110-200"
+  ],
+  "label": "#2 DICK Y JANE",
+  "cap": "APRENDER A LEER",
+  "txt": "Número dos: Dick y Jane. Eran los protagonistas de una serie de libros para aprender a leer, creados por Zerna Sharp, una antigua maestra, y escritos por William S. Gray. Aparecieron en 1930, y tenían a toda una familia: Mamá, Papá, la hermanita Sally, el perro Spot, la gata Puff y un osito de peluche llamado Tim."
+ },
+ {
+  "src": [
+   "SR@110-200",
+   "LM@110-200"
+  ],
+  "label": "#2 DICK Y JANE",
+  "cap": "EL 80 POR CIENTO",
+  "txt": "Llegaron a su mayor popularidad en los años cincuenta, cuando el ochenta por ciento de los alumnos de primer grado de Estados Unidos aprendían a leer con ellos. Usaban el método de palabra completa, también llamado mira y di: cada página presentaba una sola palabra nueva, y cada cuento solo cinco. Por eso las frases se repetían una y otra vez."
+ },
+ {
+  "src": [
+   "HQ@200-290",
+   "LG@200-290"
+  ],
+  "label": "#2 DICK Y JANE",
+  "cap": "EL FINAL DE UNA ÉPOCA",
+  "txt": "Pero no todos estaban contentos. En 1955 el libro Por qué Juanito no puede leer, de Rudolf Flesch, criticó el método porque no enseñaba fonética. La edición de 1965 fue la última, y presentó por primera vez a una familia afroamericana en un libro de lectura de primer grado. Los libros se siguieron vendiendo hasta 1973, y para los ochenta ya habían desaparecido de las escuelas."
+ },
+ {
+  "src": [
+   "SR@200-290",
+   "HQ@290-380"
+  ],
+  "label": "#3 EL PIZARRÓN",
+  "cap": "DE NEGRO A VERDE",
+  "txt": "Número tres: el pizarrón. Los primeros pizarrones se hacían con láminas delgadas de pizarra, una piedra negra o gris oscuro. En Estados Unidos, el primer uso registrado del gis sobre un pizarrón fue el 21 de septiembre de 1801, en un curso de matemáticas del profesor George Baron. Y el gis de colores se le atribuye a James Pillans, en 1814."
+ },
+ {
+  "src": [
+   "LG@290-380",
+   "SR@290-380"
+  ],
+  "label": "#3 EL PIZARRÓN",
+  "cap": "EL PIZARRÓN VERDE",
+  "txt": "Las superficies verdes de porcelana esmaltada se usaron por primera vez en 1930, y en Estados Unidos los pizarrones verdes empezaron a aparecer en las escuelas en los años cincuenta. Los mejores, de acero esmaltado con porcelana, duraban de diez a veinte años de uso intenso. Desde los años dos mil, los pizarrones blancos y los electrónicos venden mucho más."
+ },
+ {
+  "src": [
+   "LM@200-290",
+   "SP@20-110"
+  ],
+  "label": "#4 LAS COPIAS MORADAS",
+  "cap": "LA MÁQUINA DITTO",
+  "txt": "Número cuatro: las copias moradas. Antes de las fotocopiadoras, las tareas y los exámenes se imprimían en la escuela con dos máquinas: el mimeógrafo y el duplicador de alcohol, conocido en Norteamérica como máquina Ditto. El duplicador lo inventó en Alemania Wilhelm Ritzerfeld en 1923, y el fabricante más conocido del mundo fue Ditto Corporation, de Illinois."
+ },
+ {
+  "src": [
+   "HQ@380-470",
+   "SP@110-200"
+  ],
+  "label": "#4 LAS COPIAS MORADAS",
+  "cap": "EL OLOR A ALCOHOL",
+  "txt": "Las copias del duplicador salían de un tono morado o lavanda, que se iba aclarando con cada copia. Y el aroma ligeramente dulce de las hojas recién salidas de la máquina fue parte de la vida escolar de toda una época. El mimeógrafo daba copias más oscuras y legibles. Desde finales de los sesenta, la fotocopiadora los fue desplazando a ambos."
+ },
+ {
+  "src": [
+   "SR@125-210",
+   "LG@380-470"
+  ],
+  "label": "#4 LAS COPIAS MORADAS",
+  "cap": "EDISON Y EL MIMEÓGRAFO",
+  "txt": "El mimeógrafo tiene una historia curiosa. Funciona empujando tinta a través de un esténcil, y una de sus raíces está en Thomas Edison, que en 1876 patentó una pluma eléctrica para perforar esténciles y una prensa para copiarlos. La palabra mimeógrafo la usó por primera vez Albert Blake Dick, cuando compró la licencia de las patentes de Edison en 1887."
+ },
+ {
+  "src": [
+   "FS@30-120",
+   "FS@100-200"
+  ],
+  "label": "#5 LAS TIRAS DE DIAPOSITIVAS",
+  "cap": "EL FILMSTRIP",
+  "txt": "Número cinco: las tiras de diapositivas, o filmstrips. Eran un rollo de película de treinta y cinco milímetros con imágenes fijas en orden, por lo general de treinta y dos a sesenta y cuatro. Desde los años veinte hasta los ochenta fueron una alternativa barata a las películas, ocupaban poco espacio y se rebobinaban muy rápido."
+ },
+ {
+  "src": [
+   "FS@125-238",
+   "SL@40-130"
+  ],
+  "label": "#5 LAS TIRAS DE DIAPOSITIVAS",
+  "cap": "CON SU DISCO Y SU CAMPANITA",
+  "txt": "Las tiras podían venir con texto en cada imagen, con un guion para el maestro, o con un disco o una cinta que narraba la historia. Esta, por ejemplo, se llama Hermanos y hermanas, de 1953, y cuenta la historia de Steve, un niño que desearía no tener tantos hermanos. A finales de los ochenta, los videocasetes, cada vez más baratos, las volvieron obsoletas."
+ },
+ {
+  "src": [
+   "LM@290-380",
+   "LM@380-470"
+  ],
+  "label": "#6 LAS PELÍCULAS DE MODALES",
+  "cap": "EL COMEDOR, 1959",
+  "txt": "Número seis: las películas de modales. En los años cincuenta, las escuelas proyectaban cortos educativos sobre cómo comportarse. Este se llama Lunchroom Manners, modales en el comedor, de 1959. En ella, un títere grosero y torpe, el señor Bungle, les muestra a los niños cómo no hay que portarse en la cafetería de la escuela. Con los años se volvió una película de culto."
+ },
+ {
+  "src": [
+   "HQ@470-560",
+   "SR@380-470"
+  ],
+  "label": "#6 LAS PELÍCULAS DE MODALES",
+  "cap": "CÓMO AYUDA EL SILENCIO, 1953",
+  "txt": "Había películas para todo: Cómo ayuda el silencio en la escuela, de 1953; Las reglas de la escuela y cómo nos ayudan, también de 1953; o Seamos buenos ciudadanos en la escuela. La idea era siempre la misma: que las reglas hacían la vida más agradable, tranquila y segura. Muchas de estas películas hoy se conservan y se pueden ver gratis en Internet Archive."
+ },
+ {
+  "src": [
+   "LM@470-560",
+   "EH@20-110"
+  ],
+  "label": "#7 LA LONCHERA DE METAL",
+  "cap": "HOPALONG CASSIDY, 1950",
+  "txt": "Número siete: la lonchera de metal. La primera lonchera decorada con un personaje famoso salió en 1935, y era de Mickey Mouse. Pero en 1950 Aladdin Industries creó la primera lonchera infantil basada en un programa de televisión: Hopalong Cassidy. Salió a tiempo para el regreso a clases de 1950, y solo en su primer año vendió seiscientas mil unidades."
+ },
+ {
+  "src": [
+   "EH@110-200",
+   "LG@380-470"
+  ],
+  "label": "#7 LA LONCHERA DE METAL",
+  "cap": "120 MILLONES",
+  "txt": "En 1953 llegaron las de Roy Rogers y Dale Evans, y después siguieron más de cuatrocientos cincuenta modelos decorados. Entre 1950 y 1970 se vendieron más de ciento veinte millones de loncheras de metal, muchas con su termo. Pero desde los años setenta, empezando en Florida, muchas escuelas las prohibieron, porque los padres decían que se usaban como armas en las peleas."
+ },
+ {
+  "src": [
+   "EH@200-290",
+   "LM@35-95"
+  ],
+  "label": "#7 LA LONCHERA DE METAL",
+  "cap": "UNA PIEZA DE COLECCIÓN",
+  "txt": "Hoy, algunas loncheras de los años cincuenta y sesenta se venden en miles de dólares. En 1999, una lonchera de Superman de 1954 se subastó en once mil quinientos dólares, el precio más alto que se había pagado por una lonchera. Las loncheras de vinilo llegaron en 1959, y en los noventa el plástico terminó de reemplazar al metal."
+ },
+ {
+  "src": [
+   "EH@290-380",
+   "LM@80-170"
+  ],
+  "label": "#8 LA LECHE DE LA ESCUELA",
+  "cap": "",
+  "txt": "Número ocho: la leche de la escuela. En 1942, en plena Segunda Guerra Mundial, el Departamento de Agricultura publicó un folleto que llamaba a la leche un alimento de la victoria, y esperaba reducir la desnutrición de los niños. Después, el programa quedó autorizado por la Ley Agrícola de 1954, con la idea de dar a los estudiantes más acceso a la leche."
+ },
+ {
+  "src": [
+   "EH@380-470",
+   "EH@470-560"
+  ],
+  "label": "#8 LA LECHE DE LA ESCUELA",
+  "cap": "MEDIA PINTA",
+  "txt": "El programa servía al mismo tiempo para apoyar a los productores de leche y para que los niños tomaran más. A las escuelas se les reembolsa por cada media pinta que sirven, y según los ingresos de la familia, el alumno compra la leche subsidiada o la recibe gratis. Desde la Ley de Nutrición Infantil de 1966, el programa está autorizado de forma permanente."
+ },
+ {
+  "src": [
+   "SP@200-290",
+   "HQ@20-80"
+  ],
+  "label": "#9 LOS PIONEROS DE LA POLIO",
+  "cap": "",
+  "txt": "Número nueve: la vacuna contra la polio. El 23 de febrero de 1954, la vacuna de Jonas Salk se probó en la Escuela Primaria Arsenal y en el Hogar Watson para Niños, en Pittsburgh. Luego vino la prueba de campo de Francis, el experimento médico más grande de la historia hasta entonces, que empezó con unos cuatro mil niños de una escuela primaria de Virginia."
+ },
+ {
+  "src": [
+   "SP@290-380",
+   "LG@470-520"
+  ],
+  "label": "#9 LOS PIONEROS DE LA POLIO",
+  "cap": "1.8 MILLONES DE NIÑOS",
+  "txt": "Al final participaron un millón ochocientos mil niños en cuarenta y cuatro estados. Los resultados se anunciaron el 12 de abril de 1955, y después vinieron campañas de vacunación infantil impulsadas por la Marcha de los Diez Centavos. Los casos anuales en Estados Unidos bajaron de treinta y cinco mil en 1953 a cinco mil seiscientos en 1957, y para 1961 solo se registraron ciento sesenta y uno."
+ },
+ {
+  "src": [
+   "HW@230-320",
+   "HW@320-410"
+  ],
+  "label": "#10 LA CALIGRAFÍA PALMER",
+  "cap": "",
+  "txt": "Número diez: la caligrafía. Durante décadas, los niños aprendían a escribir en cursiva con el método Palmer, desarrollado por Austin Palmer a finales del siglo diecinueve, con movimientos elípticos y rítmicos de todo el brazo. Se volvió el sistema de escritura más popular de Estados Unidos, pero empezó a perder popularidad en los años cincuenta."
+ },
+ {
+  "src": [
+   "HW@410-500",
+   "HW@100-160"
+  ],
+  "label": "#10 LA CALIGRAFÍA PALMER",
+  "cap": "EL BOLÍGRAFO",
+  "txt": "Al mismo tiempo llegó otro cambio: el bolígrafo. El primero con éxito comercial en Estados Unidos, el Reynolds Rocket, salió a la venta el 29 de octubre de 1945 en la tienda Gimbels de Nueva York, a doce dólares con cincuenta. En 1953 Marcel Bich acortó su nombre a Bic. Esta película de 1963 se llama La caligrafía es importante."
+ },
+ {
+  "src": [
+   "SX@60-150",
+   "SX@150-240"
+  ],
+  "label": "#11 LA REGLA DE CÁLCULO",
+  "cap": "",
+  "txt": "Número once: la regla de cálculo. Es una calculadora mecánica de reglas deslizantes, desarrollada en el siglo diecisiete por el reverendo William Oughtred a partir de los logaritmos de John Napier. Antes de las calculadoras de bolsillo, era la herramienta de cálculo más usada en la ciencia y la ingeniería, y su uso siguió creciendo en los años cincuenta y sesenta."
+ },
+ {
+  "src": [
+   "SX@240-330",
+   "SX@330-420"
+  ],
+  "label": "#11 LA REGLA DE CÁLCULO",
+  "cap": "EL FIN, 1972",
+  "txt": "Pero en 1972 llegó la calculadora científica de mano HP-35, y cuando se volvió barata, a mediados de los setenta, las reglas de cálculo quedaron prácticamente obsoletas. Esta película de entrenamiento, de 1944, explica cómo usarla para proporciones, porcentajes, cuadrados y raíces cuadradas."
+ },
+ {
+  "src": [
+   "SL@130-220",
+   "SP@380-470"
+  ],
+  "label": "#12 EL SPUTNIK Y LA MATEMÁTICA MODERNA",
+  "cap": "4 DE OCTUBRE DE 1957",
+  "txt": "Y el número doce: el día que un satélite cambió las escuelas. El 4 de octubre de 1957 la Unión Soviética lanzó el Sputnik, el primer satélite artificial. Muchos estadounidenses temieron que la educación soviética fuera superior. El 2 de septiembre de 1958 se firmó la Ley de Educación para la Defensa Nacional, que llevó más de mil millones de dólares a mejorar la enseñanza de las ciencias."
+ },
+ {
+  "src": [
+   "SL@220-310",
+   "SX@420-510"
+  ],
+  "label": "#12 EL SPUTNIK Y LA MATEMÁTICA MODERNA",
+  "cap": "LA MATEMÁTICA MODERNA",
+  "txt": "También llegó la matemática moderna, o New Math: teoría de conjuntos, lógica y bases distintas de diez. Pero muchos maestros no la entendían, y los padres no podían ayudar a sus hijos con la tarea. En 1965 el músico Tom Lehrer le dedicó una canción satírica, y para finales de los setenta la matemática moderna ya estaba prácticamente abandonada."
+ },
+ {
+  "src": [
+   "SB@30-120",
+   "SB@120-210"
+  ],
+  "label": "BONUS: EL AUTOBÚS AMARILLO",
+  "cap": "",
+  "txt": "Y un bonus que no desapareció: el autobús escolar amarillo. En 1939, el experto en educación rural Frank W. Cyr organizó una conferencia en la Universidad de Columbia que acordó cuarenta y cuatro normas para los autobuses escolares. De ahí salió el color oficial, el amarillo, elegido porque se veía mejor al amanecer y al atardecer y contrastaba con las letras negras."
+ },
+ {
+  "src": [
+   "SB@210-300",
+   "SB@300-390"
+  ],
+  "label": "BONUS: EL AUTOBÚS AMARILLO",
+  "cap": "EL AUTOBÚS Y TÚ, 1951",
+  "txt": "Esta película de 1951 se llama El autobús escolar y tú, y enseñaba cómo subir y bajar del autobús, cuándo y por dónde cruzar la calle, y el trabajo de las patrullas escolares que ayudaban a los niños en las esquinas y en las paradas. Muchas de las normas de 1939 se han modificado, pero el color amarillo sigue siendo parte de todos los autobuses escolares de Norteamérica."
+ },
+ {
+  "src": [
+   "SL@310-400",
+   "SL@400-490"
+  ],
+  "label": "LA ESCUELA DE LOS AÑOS 50",
+  "cap": "LA BIBLIOTECA",
+  "txt": "Mientras tanto, las escuelas cambiaban. En 1940 había alrededor de medio millón de estudiantes universitarios en Estados Unidos; para 1960 ya eran tres punto seis millones. Los niños que hacían simulacros bajo el pupitre y leían a Dick y Jane fueron la primera generación que llegó en masa a la universidad."
+ },
+ {
+  "src": [
+   "SR@470-560",
+   "HQ@560-620"
+  ],
+  "label": "LA ESCUELA DE LOS AÑOS 50",
+  "cap": "",
+  "txt": "Simulacros bajo el pupitre, Dick y Jane, el pizarrón verde, las copias moradas, las tiras de diapositivas, las películas de modales, la lonchera de metal, la media pinta de leche, la vacuna de la polio, la caligrafía Palmer, la regla de cálculo y el Sputnik. Algunas cosas desaparecieron, y otras siguen aquí, como ese autobús amarillo."
+ },
+ {
+  "src": [
+   "LG@20-80",
+   "LM@500-560"
+  ],
+  "label": "LA ESCUELA DE LOS AÑOS 50",
+  "cap": "",
+  "txt": "¿Cuál de estas cosas viviste tú, o te contaron tus padres o tus abuelos? ¿Te tocó oler una copia morada recién impresa o hacer un simulacro debajo del pupitre? Cuéntanos en los comentarios. Y si te gustó este viaje a los días dorados de América, suscríbete para no perderte el próximo."
+ }
+]

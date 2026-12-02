@@ -1,0 +1,12 @@
+HQ HowQuiet1953/HowQuiet1953_512kb.mp4 @0+628
+SR SchoolRules/SchoolRules_512kb.mp4 @0+612
+LM lunchroom_manners/lunchroom_manners_512kb.mp4 @0+571
+LG LetsBeGo1953/LetsBeGo1953_512kb.mp4 @0+528
+SB 201330_The_School_Bus_and_You/201330_The_School_Bus_and_You_master.intros.mp4 @0+608
+SL 6123_School_Libraries_in_Action_01_00_41_25/6123_School_Libraries_in_Action_01_00_41_25.mp4 @0+900
+SX SlideRule/SlideRule.mp4 @0+900
+FS brothers_and_sisters_1953/brothers_and_sisters_1953_512kb.mp4 @0+250
+EH EatforHe1954/EatforHe1954_512kb.mp4 @0+624
+SP WhatAbou1958/WhatAbou1958_512kb.mp4 @0+874
+HW HandwritingIsImportant/HandwritingIsImportant.mp4 @0+557
+DC 171-66/171-66.mp4 @0+559
