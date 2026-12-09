@@ -1,0 +1,91 @@
+import json
+T = "MOLLY MOO-COW"
+S = [
+ dict(src=["BF@40-100", "HS@40-100"], label=T, cap="",
+      txt="Una vaca de ojos enormes corre por un bosque lleno de color. Salva mariposas, espanta cazadores y termina en una isla desierta. Se llamaba Molly Moo-Cow, y en los años treinta quiso competir con las caricaturas de Disney. Hoy casi nadie la recuerda. Estos son diez datos increíbles que probablemente no sabías sobre ella."),
+ dict(src=["PW@60-100", "PP@40-100"], label=T, cap="RAINBOW PARADE",
+      txt="Molly Moo-Cow fue un personaje de la serie Rainbow Parade, el desfile del arcoíris, del estudio Van Beuren, de Nueva York. Sus creadores fueron Burt Gillett y Tom Palmer. Solo se hicieron seis cortos con ella, entre 1935 y 1936. Pero para entender a Molly, primero hay que conocer a los dos hombres que la crearon, y al estudio donde nació."),
+
+ dict(src=["HS@40-100", "BF@40-100"], label="DATO 1", cap="EL HOMBRE DE LOS TRES CERDITOS",
+      txt="Dato número uno: Molly nació de la mano de uno de los directores más famosos de su época. Burt Gillett había dirigido en Disney dos cortos ganadores del Óscar: Flowers and Trees, de 1932, el primer corto de Disney en Technicolor, y The Three Little Pigs, Los tres cerditos, de 1933, uno de los cortos animados más exitosos de los años treinta. Los dos fueron elegidos para el Registro Nacional de Películas de Estados Unidos."),
+ dict(src=["RV@40-100", "TT@40-100"], label="DATO 1", cap="DE NUEVA YORK A DISNEY",
+      txt="Gillett había empezado como dibujante de periódicos. En 1918 entró a la animación en Nueva York, y trabajó con personajes como Mutt y Jeff, Koko el Payaso, Krazy Kat y el Gato Félix. En abril de 1929 entró a Disney, donde dirigió cortos de Mickey Mouse como The Chain Gang y The Picnic, donde aparece por primera vez Pluto. Y después dirigió las Silly Symphonies."),
+ dict(src=["PP@110-170", "HS@110-170"], label="DATO 1", cap="EL DIRECTOR DE MICKEY",
+      txt="En el verano de 1929, Gillett y Ub Iwerks eran los dos directores principales de Disney: Iwerks hacía las Silly Symphonies y Gillett los cortos de Mickey. Cuando Iwerks se fue del estudio en 1930, Gillett se quedó también con las Silly Symphonies. Los animadores lo recordaban por su entusiasmo: actuaba las escenas con mucha energía cuando planeaba los cortos con el equipo."),
+ dict(src=["BF@110-170", "RV@110-170"], label="DATO 1", cap="EL FICHAJE",
+      txt="Por el éxito de Los tres cerditos, en 1934 el estudio Van Beuren contrató a Gillett para dirigir toda su producción y competir de frente con Disney. Van Beuren hacía caricaturas para la distribuidora RKO, y quería algo más elegante que sus viejas series. Gillett llegó con una idea clara: hacer en Nueva York lo mismo que hacía Disney en California."),
+
+ dict(src=["TT@110-170", "PP@180-240"], label="DATO 2", cap="EL SOCIO OLVIDADO",
+      txt="Dato número dos: el cocreador de Molly tenía otro nombre. Tom Palmer nació en Nueva York como Antonio Giuseppe Alfonso Pipolo, y luego se cambió el apellido. Empezó en las caricaturas de Mutt y Jeff, animó al conejo Oswald, y a finales de 1930 entró a Disney, donde trabajó en cortos de Mickey Mouse y Silly Symphonies hasta 1933."),
+ dict(src=["HS@180-240", "HS@110-170"], label="DATO 2", cap="LA PRUEBA DE LÁPIZ",
+      txt="Se dice que Palmer fue quien convenció a Disney de usar la prueba de lápiz como regla del estudio: filmar los dibujos sin terminar de un animador para ver cómo se movían antes de pasarlos en limpio. Después lo contrató Leon Schlesinger, el productor de Looney Tunes, como su director principal. Ahí introdujo a Buddy, el reemplazo de Bosko. Pero Warner rechazó sus cortos, y lo despidieron."),
+ dict(src=["HS@180-240", "BF@110-170"], label="DATO 2", cap="EL REEMPLAZO",
+      txt="¿Y quién lo reemplazó como director principal en Warner? Friz Freleng, que después sería uno de los grandes de Looney Tunes. Palmer, por su parte, se fue a Van Beuren a dirigir junto a su amigo Burt Gillett. Y ahí, entre los dos, crearon a Molly Moo-Cow. Más tarde, Palmer trabajó en la película Los viajes de Gulliver, de Fleischer, y en películas de entrenamiento para el ejército."),
+
+ dict(src=["PW@60-100", "BF@180-240"], label="DATO 3", cap="TODO A COLOR",
+      txt="Dato número tres: Molly fue parte de una apuesta muy arriesgada. Gillett decidió que el estudio Van Beuren solo haría cortos a color, algo muy innovador para la animación de esa época. Así nació Rainbow Parade, una serie a color que imitaba a las Silly Symphonies de Disney. Uno de los primeros fue Pastry Town Wedding, la boda en el pueblo de los pasteles, de 1934, que estás viendo ahora."),
+ dict(src=["RV@180-240", "TT@180-240"], label="DATO 3", cap="ADIÓS A LOS VIEJOS PERSONAJES",
+      txt="Con Rainbow Parade, Gillett eliminó de inmediato las series y personajes anteriores del estudio, como Cubby Bear, de quien hablamos en el video anterior. La mayoría de los cortos tenían personajes que solo aparecían una vez. Pero algunos se repetían, y el más importante de todos fue Molly Moo-Cow. Por eso decimos que Molly fue, en cierto modo, la estrella del arcoíris."),
+ dict(src=["PP@250-310", "HS@250-310"], label="DATO 3", cap="A MEDIO CAMINO",
+      txt="Hay que decir que los historiadores no fueron muy amables con Rainbow Parade. Según ellos, la mayoría de estos cortos perdieron la energía loca y la imaginación de las caricaturas anteriores del estudio, pero tampoco llegaron nunca al encanto, al dibujo ni a las historias de Disney, que era justo lo que querían alcanzar. Se quedaron, como se dice, a medio camino."),
+
+ dict(src=["BF@250-310", "HS@40-100"], label="DATO 3", cap="TODDLE TALES",
+      txt="Antes de Rainbow Parade, Gillett probó otra idea en Van Beuren: una serie llamada Toddle Tales, que mezclaba animación con niños de carne y hueso, que aparecían al principio y al final, como si escucharan el cuento. Solo se estrenaron tres. Y esa idea de unos niños escuchando una historia volvió a aparecer en el primer corto de Molly, como verás en el siguiente dato."),
+ dict(src=["PP@40-100", "PP@110-170"], label="DATO 4", cap="PICNIC PANIC",
+      txt="Dato número cuatro: en su primera aparición, Molly era la villana. Fue en The Picnic Panic, de 1935, dirigida por Burt Gillett y Tom Palmer para RKO. Unos niños miran la lluvia por la ventana cuando escuchan a alguien cantar en la cocina: una cafetera, una tetera y un hervidor que cantan sobre la lluvia, y luego les cuentan una historia."),
+ dict(src=["PP@180-240", "PP@250-310"], label="DATO 4", cap="LA VACA QUE ARRUINÓ EL DÍA",
+      txt="La historia es la de un picnic: el señor Cafetera y su esposa, la Tetera, salen al campo con su familia. Todo va muy bien, hasta que aparece Molly Moo-Cow y les arruina la diversión. Entonces la familia de la cafetera se defiende y la espanta. Fue la única vez que Molly hizo el papel de antagonista. A partir de ahí, siempre sería la heroína."),
+
+ dict(src=["HS@40-100", "HS@110-170"], label="DATO 5", cap="THE HUNTING SEASON",
+      txt="Dato número cinco: su primer papel de heroína fue contra un cazador. En The Hunting Season, la temporada de caza, también de 1935, Molly disfruta de la vida al aire libre, hasta que llega un cazador y empieza a perseguir a los animales del bosque. Y Molly hace todo lo posible por deshacerse de él."),
+ dict(src=["HS@180-240", "HS@250-310"], label="DATO 5", cap="LA PROTECTORA DEL BOSQUE",
+      txt="Desde ese corto, el papel de Molly quedó claro: una vaca de buen corazón que siempre termina ayudando a otros, sean animales del bosque, mariposas o un náufrago. Es un papel muy parecido al de los personajes tiernos de las Silly Symphonies, que era justo lo que Gillett quería imitar."),
+ dict(src=["HS@320-380", "HS@390-430"], label="DATO 5", cap="EL HUMOR DEL CAMPO",
+      txt="Mira cómo el corto alterna escenas tranquilas del bosque con persecuciones rápidas. Era la fórmula de Gillett: la belleza y la ternura al estilo Disney, mezcladas con los golpes y las carreras de las caricaturas de Nueva York. A veces funcionaba, y a veces no. Pero en Molly, esa mezcla tenía cierto encanto."),
+
+ dict(src=["BF@40-100", "BF@110-170"], label="DATO 6", cap="TECHNICOLOR",
+      txt="Dato número seis: Molly fue de las primeras en estrenar un color mejor. Molly Moo-Cow and the Butterflies, Molly y las mariposas, de 1935, fue su primera aparición en Technicolor de tres colores, el mismo sistema que usaba Disney. Ese proceso reemplazó al viejo Cinecolor que el estudio usaba antes, y por eso los colores de este corto se ven mucho más vivos."),
+ dict(src=["BF@180-240", "BF@250-310"], label="DATO 6", cap="EL COLECCIONISTA",
+      txt="En este corto, Molly vive en un bosque y le encanta ver volar a las mariposas. Pero llega un coleccionista de mariposas que empieza a atraparlas para su colección. Molly se las arregla para liberarlas a todas, y al final las mariposas la recompensan por su buena acción. Es una de las historias más dulces de toda la serie."),
+ dict(src=["BF@320-380", "BF@390-450"], label="DATO 6", cap="LAS MARIPOSAS",
+      txt="Fíjate en los fondos del bosque y en los colores. Era exactamente lo que Gillett buscaba: que el público sintiera que estaba viendo algo tan bonito como lo de Disney. Y según los historiadores, cuando en 1936 el estudio apostó por series más ambiciosas, como Toonerville y el Gato Félix, el público de la época las recibió muy bien."),
+
+ dict(src=["RV@40-100", "RV@110-170"], label="DATO 7", cap="RIP VAN WINKLE",
+      txt="Dato número siete: Molly también visitó los cuentos clásicos. En Molly Moo-Cow and Rip Van Winkle, de 1935, Molly encuentra en el bosque un pueblo de gnomos. Y se mete en un montón de travesuras por eso. El título viene de Rip Van Winkle, un cuento clásico estadounidense, aunque aquí la protagonista sigue siendo Molly."),
+ dict(src=["RV@180-240", "RV@250-310"], label="DATO 7", cap="LOS GNOMOS",
+      txt="Esta copia viene de una colección de caricaturas en video, y por eso los colores se ven distintos a los de otros cortos. Fíjate en el bosque y en los gnomos. Rainbow Parade se apoyaba mucho en cuentos e historias conocidas, porque así el público reconocía la historia desde el primer momento, igual que en las Silly Symphonies de Disney."),
+ dict(src=["RV@320-380", "RV@390-440"], label="DATO 7", cap="UN CORTO OLVIDADO",
+      txt="Antes de este corto, en 1935, hubo otro llamado Molly Moo-Cow and the Indians, donde Molly viaja al oeste con unos colonos. No lo vamos a mostrar, porque retrata a los pueblos indígenas con estereotipos de la época que hoy no compartimos. Pero es parte de la historia: fue el cuarto de los seis cortos de Molly."),
+
+ dict(src=["TT@40-100", "TT@110-170"], label="DATO 8", cap="TOONERVILLE TROLLEY",
+      txt="Dato número ocho: Molly hizo una aparición especial en otra serie. Toonerville Trolley, estrenada el diecisiete de enero de 1936, fue la primera caricatura basada en Toonerville Folks, una tira cómica de Fontaine Fox que se publicaba desde 1908. La historia trata de un tranvía viejo y destartalado, manejado por un viejo capitán, el Skipper, que corre para alcanzar todos los trenes."),
+ dict(src=["TT@180-240", "TT@250-310"], label="DATO 8", cap="EL TRANVÍA ROJO",
+      txt="En el corto, el Skipper sale con su tranvía en la mañana, y se cruza con Molly Moo-Cow, que lo hace descarrilar y termina en un charco de lodo. Para arreglarlo, pintan el tranvía de rojo. Pero más adelante se encuentra con un toro, que lo ataca por el color. Y cuando por fin llega a la estación, descubre que su tren no pasaba sino hasta la semana siguiente."),
+ dict(src=["TT@320-380", "TT@40-100"], label="DATO 8", cap="JOSEPH BARBERA",
+      txt="Y aquí hay una sorpresa: Katrinka, la mujer fortachona de Toonerville, fue animada por Joseph Barbera, el mismo que años después crearía Tom y Jerry con William Hanna, y luego Los Picapiedra. Fue Burt Gillett quien lo contrató en Van Beuren, por veinticinco dólares a la semana, en uno de sus primeros trabajos en la animación."),
+
+ dict(src=["RC@20-80", "RC@90-150"], label="DATO 9", cap="ROBINSON CRUSOE",
+      txt="Dato número nueve: su último corto fue en una isla desierta. Molly Moo-Cow and Robinson Crusoe, estrenado el veintiocho de febrero de 1936, fue la última aparición de Molly. Aquí Molly queda a la deriva en el mar y llega a una isla remota. Ahí encuentra a Robinson Crusoe, el náufrago de la famosa novela, que estaba feliz de estar completamente solo."),
+ dict(src=["RC@160-220", "RC@20-80"], label="DATO 9", cap="AMIGOS AL FINAL",
+      txt="Pero cuando Crusoe ve a Molly, la echa de la isla. Después se mete en problemas, y Molly regresa corriendo a salvarlo. Al final, Robinson Crusoe y Molly Moo-Cow terminan como mejores amigos. Y con ese final feliz se despidió Molly del cine, apenas diez meses después de su primera aparición."),
+
+ dict(src=["RV@250-310", "PP@320-380"], label="DATO 10", cap="EL FIN DEL ESTUDIO",
+      txt="Dato número diez: Molly desapareció por culpa de Disney. Van Beuren distribuía sus cortos a través de RKO. Pero en 1936, RKO firmó un contrato exclusivo para distribuir las caricaturas de Disney, y dejó a Van Beuren sin distribuidor. Cuando terminó el contrato de la temporada 1935-36, el estudio terminó los cortos que le faltaban y cerró. Y Molly se quedó sin casa."),
+ dict(src=["TT@250-310", "BF@180-240"], label="DATO 10", cap="UN AMBIENTE DIFÍCIL",
+      txt="Además, dentro del estudio las cosas no iban bien. Según varios animadores, Gillett dirigía con arrogancia: despedía a artistas al azar, tiraba escenas enteras, y en seis meses despidió a unas cincuenta personas. Muchos trabajaban horas extra sin pago. Algunos animadores intentaron unirse a un sindicato, en uno de los primeros movimientos sindicales de la animación."),
+ dict(src=["HS@250-310", "TT@180-240"], label="DATO 10", cap="EL REGRESO A DISNEY",
+      txt="Después del cierre, Gillett volvió a Disney el veintidós de agosto de 1936, donde dirigió el corto de Mickey Lonesome Ghosts, los fantasmas solitarios. Pero lo despidieron en 1937, según algunas versiones por su comportamiento y por gastar más de lo presupuestado. Pasó por MGM y por el estudio de Walter Lantz,."),
+
+ dict(src=["RV@250-310", "BF@40-100"], label="DATO 10", cap="EL SINDICATO",
+      txt="El catorce de febrero de 1935, Gillett reunió al personal para decirles que sabía de sus planes sindicales, y los intimidó para que los abandonaran. Después despidió a una entintadora, Sadie Bodin, que animaba a sus compañeras a negarse al trabajo extra. El sindicato presentó una queja ante la Junta Nacional de Relaciones Laborales, pero la junta falló a favor del estudio."),
+ dict(src=["PP@320-380", "TT@250-310"], label="DATO 10", cap="UN FINAL TRISTE",
+      txt="La historia de Gillett terminó de forma triste. Su mala reputación entre los animadores de Nueva York y de California hizo que en 1939 se retirara de la animación. El censo de 1940 lo registró sin trabajo. En 1942 trabajaba en un restaurante de autoservicio, luego como operador de máquinas, y en 1950 como empleado de mantenimiento en una fábrica de dulces. El director de Los tres cerditos murió en 1971."),
+ dict(src=["BF@250-310", "RV@180-240"], label=T, cap="LA TELEVISIÓN",
+      txt="Pero Molly no desapareció del todo. Sus cortos se vendieron después para la televisión, a través de Walter O. Gutlohn y Commonwealth Pictures. Así llegaron a muchas casas años después de su estreno. Y hoy, varios de sus cortos se pueden encontrar en colecciones de caricaturas de dominio público."),
+ dict(src=["PP@250-310", "HS@320-380"], label=T, cap="SEIS CORTOS",
+      txt="Recapitulemos los seis cortos de Molly: The Picnic Panic, donde era la villana; The Hunting Season, su primer papel de heroína; Molly y las mariposas, su primer corto en Technicolor; Molly y los indios; Molly y Rip Van Winkle; y Molly y Robinson Crusoe, el último. Además de su aparición especial en Toonerville Trolley."),
+ dict(src=["BF@320-380", "RC@90-150"], label=T, cap="",
+      txt="Molly Moo-Cow, la vaca que quiso competir con Mickey Mouse a todo color. Nacida de un director de Óscar, creada en un estudio que cerró apenas un año después, y olvidada por casi todos. ¿La conocías? ¿Cuál de sus cortos te gustaría ver completo? Cuéntanos en los comentarios. Y suscríbete para más datos de caricaturas clásicas que la historia dejó atrás."),
+]
+json.dump(S, open("script.json", "w"), ensure_ascii=False, indent=1)
+print(len(S), sum(len(s["txt"].split()) for s in S))
