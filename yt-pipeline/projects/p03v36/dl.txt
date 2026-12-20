@@ -1,0 +1,17 @@
+SG Space_Ghost_and_Dino_Boy
+SH Space_Ghost_and_Dino_Boy
+HC herculoids01mutoids
+SM Spider-Man-67-Collection
+SO spider-man-67-latin-opening
+F1 1967-fantastic-four-opening
+F2 1967-fantastic-four-opening
+F3 1967-fantastic-four-opening
+FC 1967-fantastic-four-opening
+SU 1967-adventures-of-superman-stay-tuned-bumper
+SI the-new-adventures-of-superman-intro-1966-1970
+B1 birdman_y_el_trio_galaxia
+B2 birdman_y_el_trio_galaxia
+SC scooby-doo_20210808
+SF super-friends-intro-hanna-barbera-1973-better-quality
+SE x44az75
+JO josie-and-the-pussy-cats-1970-s-1-ep-10

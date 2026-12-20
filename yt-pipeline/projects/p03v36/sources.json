@@ -1,0 +1,19 @@
+{
+ "B1": "src/B1.mp4",
+ "B2": "src/B2.mp4",
+ "F1": "src/F1_crop.mp4",
+ "F2": "src/F2_crop.mp4",
+ "F3": "src/F3_crop.mp4",
+ "FC": "src/FC_crop.mp4",
+ "HC": "src/HC_crop.mp4",
+ "SC": "src/SC.mp4",
+ "SE": "src/SE.mp4",
+ "SF": "src/SF.mp4",
+ "SG": "src/SG_part1.mp4",
+ "SH": "src/SH_slice.mp4",
+ "SI": "src/SI.mp4",
+ "SM": "src/SM.mp4",
+ "SO": "src/SO_crop.mp4",
+ "SU": "src/SU_crop.mp4",
+ "JO": "src/JO.mp4"
+}

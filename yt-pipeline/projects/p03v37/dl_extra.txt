@@ -1,0 +1,8 @@
+JL will-the-real-jerry-lewis-please-sit-down-filmation/JerryLewis5Episodes/001 - Double Trouble.mp4 @20+900
+WH wheres-huddles_202606/Wheres Huddles S1 E01 - The Old Swimming Hole.mp4 @0+900
+SB sabrina-the-teenage-witch-1970/1971 Sabrina the Teenage Witch/Sabrina, the Teenage Witch 1971 Episode 01 – The Fairy Godmother ~ Hiccups.mp4 @0+900
+GG GroovieGoolies_neva/GroovieGooliesEpisode001WhenIGrowUp.mp4 @0+900
+JO josie-and-the-pussy-cats-1970-s-1-ep-10/Josie and the Pussy Cats (1970) S1 EP01.mp4 @0+900
+HW HotWheels1969/Hot Wheels/The Winner - Hot Head.mp4 @0+900
+MC IPHXAqI4mJRqIfu7io1Dc281ZIxpKO/tmpm4jpfqwz.mp4 @0+full
+# crops: HW bottom 22% removed (uploader watermark) -> HW_crop.mp4; MC crop 640:400:107:0 then 636:362:0:0 (pillarbox + timecode) -> MC_crop.mp4
