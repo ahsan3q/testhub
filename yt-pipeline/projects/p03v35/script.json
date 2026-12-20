@@ -1,0 +1,326 @@
+[
+ {
+  "src": [
+   "CC@250-330",
+   "RU@100-170"
+  ],
+  "label": "NAVIDAD OLVIDADA",
+  "cap": "",
+  "txt": "Un viejito calvo entra a escondidas en un orfanato y convierte ollas, relojes y paraguas en juguetes nuevos. Un reno con la nariz roja guía a Santa Claus a través de la niebla. Dos niños pobres sueñan con un país hecho de dulces. Todas estas son caricaturas navideñas que se veían en los cines hace casi noventa años, y que hoy casi nadie recuerda."
+ },
+ {
+  "src": [
+   "SD@430-510",
+   "JF@240-320"
+  ],
+  "label": "NAVIDAD OLVIDADA",
+  "cap": "6 JOYAS OLVIDADAS",
+  "txt": "En este especial de Navidad te traigo seis caricaturas navideñas olvidadas, entre 1934 y 1949. Todas tienen algo en común: hoy son de dominio público, así que cualquiera puede verlas gratis. Pero detrás de cada una hay una historia curiosa: un genio de Disney que se fue por su cuenta, un abuelo inventor, el primer reno famoso del cine y una guerra de colores entre estudios."
+ },
+ {
+  "src": [
+   "SD@30-100",
+   "CC@30-60"
+  ],
+  "label": "LA NAVIDAD EN EL CINE",
+  "cap": "LA GRAN DEPRESIÓN",
+  "txt": "Para entender estas caricaturas hay que imaginar cómo era la Navidad en los años treinta. Estados Unidos vivía la Gran Depresión. Muchas familias no tenían dinero para regalos, y eso se nota en las pantallas: varias caricaturas navideñas de la época cuentan historias de niños pobres o de huérfanos que no esperan nada. Pero en el cine, por unos minutos, todo terminaba bien."
+ },
+ {
+  "src": [
+   "CC@60-120",
+   "SD@120-180"
+  ],
+  "label": "LA NAVIDAD EN EL CINE",
+  "cap": "LA GUERRA DEL COLOR",
+  "txt": "También fue la época de la guerra del color. En 1932, Walt Disney estrenó Flowers and Trees, el primer dibujo animado en Technicolor de tres colores, y ganó el primer Óscar al mejor cortometraje animado. Además, Disney firmó un acuerdo de exclusividad con Technicolor por tres años. Así que los demás estudios tuvieron que arreglárselas con procesos de color más limitados."
+ },
+ {
+  "src": [
+   "CC@140-200",
+   "SD@200-260"
+  ],
+  "label": "LA NAVIDAD EN EL CINE",
+  "cap": "MAX FLEISCHER",
+  "txt": "Uno de esos estudios era el de Max Fleischer, el creador de Betty Boop y del Popeye animado. Fleischer quería hacer caricaturas a color desde hacía tiempo, pero su distribuidora, Paramount, estaba casi en bancarrota y no quería gastar más. Solo después del éxito de Disney, el jefe de Paramount, Adolph Zukor, aceptó. Así nació la serie Color Classics, en 1934."
+ },
+ {
+  "src": [
+   "SD@480-525",
+   "CC@400-460"
+  ],
+  "label": "LA NAVIDAD EN EL CINE",
+  "cap": "DECORADOS EN 3D",
+  "txt": "Para competir, Fleischer inventó algo muy curioso: el proceso estereóptico. Construían pequeños decorados en tres dimensiones, hechos de papel maché, madera de balsa, arcilla y cartón, y los ponían sobre una plataforma giratoria detrás de los dibujos. Así, cuando la cámara se movía, el fondo parecía tener profundidad de verdad. Fue su respuesta al color de Disney."
+ },
+ {
+  "src": [
+   "JF@30-100",
+   "JF@120-200"
+  ],
+  "label": "#6 JACK FROST (1934)",
+  "cap": "EL GENIO QUE DEJÓ A DISNEY",
+  "txt": "Número seis. Jack Frost, de 1934. Esta caricatura la produjo Ub Iwerks, y su nombre merece un minuto. Iwerks fue el compañero de Walt Disney desde los años veinte. Trabajó con él en la creación de Oswald, el conejo de la suerte, y fue quien perfeccionó el boceto de Disney que se convertiría en Mickey Mouse. Animó gran parte de Steamboat Willie."
+ },
+ {
+  "src": [
+   "JF@200-260",
+   "JF@270-340"
+  ],
+  "label": "#6 JACK FROST (1934)",
+  "cap": "COMICOLOR",
+  "txt": "Pero en enero de 1930, después de una pelea con Disney, Iwerks renunció y abrió su propio estudio. Allí creó a Flip la Rana y a Willie Whopper, y también una serie a color llamada ComiColor Cartoons, en Cinecolor. Jack Frost es parte de esa serie. Fíjate en los colores: rojos, naranjas y azules muy intensos, distintos al Technicolor de Disney."
+ },
+ {
+  "src": [
+   "JF@240-310",
+   "JF@330-400"
+  ],
+  "label": "#6 JACK FROST (1934)",
+  "cap": "EL OSITO DESOBEDIENTE",
+  "txt": "La historia: Jack Frost, un duendecillo con pincel, pinta el bosque con colores de otoño y avisa a los animales que llega el invierno. Casi todos se preparan para hibernar, menos Billy, un osito pardo que canta que no le importa, porque su abrigo es muy peludo. Su mamá lo mete en la cama, pero en cuanto sus padres se duermen, Billy se escapa por la ventana."
+ },
+ {
+  "src": [
+   "JF@330-400",
+   "JF@400-470"
+  ],
+  "label": "#6 JACK FROST (1934)",
+  "cap": "EL VIEJO INVIERNO",
+  "txt": "Afuera, las calabazas y el espantapájaros cobran vida y cantan. Pero de pronto llega una tormenta de nieve, y aparece el Viejo Invierno, un gigante helado que persigue al osito. Nadie le da refugio, salvo un zorrillo amable, al que Billy rechaza por el olor. Al final, atrapado entre carámbanos, pide perdón, y Jack Frost lo devuelve a su cama calentita."
+ },
+ {
+  "src": [
+   "JF@440-500",
+   "SD@440-500"
+  ],
+  "label": "#6 JACK FROST (1934)",
+  "cap": "DE VUELTA A DISNEY",
+  "txt": "Dos datos más. El Viejo Invierno volvió en otro corto de Iwerks, Summertime, de 1935. Y el estudio de Iwerks nunca logró competir con los grandes. En 1940 volvió a trabajar con Disney, esta vez en efectos especiales y procesos de cámara, en películas como Mary Poppins y en Los pájaros, de Alfred Hitchcock. Recibió tres nominaciones al Óscar y ganó dos."
+ },
+ {
+  "src": [
+   "SF@24-100",
+   "SF@100-200"
+  ],
+  "label": "#5 SNOW FOOLIN' (1949)",
+  "cap": "¡A CANTAR!",
+  "txt": "Número cinco. Snow Foolin', estrenada el dieciséis de diciembre de 1949. No es una caricatura cualquiera: es un Screen Song, una caricatura para cantar en el cine. En la pantalla aparecía la letra de una canción, y una pelotita rebotaba sobre cada palabra para que todo el público cantara al mismo tiempo. Aquí la canción elegida es, claro, Jingle Bells."
+ },
+ {
+  "src": [
+   "SF@215-275",
+   "SF@270-330"
+  ],
+  "label": "#5 SNOW FOOLIN' (1949)",
+  "cap": "DESDE 1929",
+  "txt": "La pelotita era un invento de los Fleischer: ya aparecía en sus Song Car-Tunes de 1926. Con sonido sincronizado, la serie pasó a llamarse Screen Songs en 1929, y durante los años treinta tuvo invitados famosos como Ethel Merman, Cab Calloway o los Mills Brothers. Se terminó en 1938, pero en 1945 Paramount la revivió, ahora a todo color, con su nuevo estudio, Famous Studios, y siguió hasta 1951."
+ },
+ {
+  "src": [
+   "SF@60-140",
+   "HH@30-90"
+  ],
+  "label": "#5 SNOW FOOLIN' (1949)",
+  "cap": "ANIMALES EN LA NIEVE",
+  "txt": "Antes de la canción, Snow Foolin' muestra a un montón de animales en la nieve, con chistes visuales cortos, uno detrás de otro: un conejo que arranca las hojas del calendario hasta el veintiuno de diciembre, un elefante que construye un iglú, un pingüino y un avestruz patinando sobre el hielo. Según los créditos, la dirigió Isadore Sparber, con historia de Isadore Klein y animación de Myron Waldman y Gordon Whittier. Y es de las últimas Screen Songs: la serie solo duró dos años más. Hoy aparece en muchas colecciones navideñas de dominio público, junto a otras caricaturas de esta lista."
+ },
+ {
+  "src": [
+   "HH@30-100",
+   "HH@100-170"
+  ],
+  "label": "#4 HECTOR'S HECTIC LIFE (1948)",
+  "cap": "UNA NOCHE DE LOCOS",
+  "txt": "Número cuatro. Hector's Hectic Life, algo así como la vida agitada de Héctor, estrenada el diecinueve de noviembre de 1948 dentro de la serie Noveltoons de Famous Studios. Héctor es un perrito blanco de nariz roja. Y en plena Nochebuena, el mismísimo Santa Claus le deja en la puerta una canasta con regalo inesperado: tres cachorritos traviesos. A partir de ahí, su noche se vuelve un caos."
+ },
+ {
+  "src": [
+   "HH@170-240",
+   "HH@240-310"
+  ],
+  "label": "#4 HECTOR'S HECTIC LIFE (1948)",
+  "cap": "BILL TYTLA",
+  "txt": "Lo que la hace especial es su director: Bill Tytla. Antes de llegar a Famous Studios, Tytla fue uno de los grandes animadores de Disney. Animó al gigante Stromboli en Pinocho, al demonio Chernabog en el segmento Una noche en el Monte Pelado de Fantasía, y partes de Blancanieves y de Dumbo. En 1998, Disney lo nombró Leyenda de Disney."
+ },
+ {
+  "src": [
+   "HH@300-375",
+   "HH@100-170"
+  ],
+  "label": "#4 HECTOR'S HECTIC LIFE (1948)",
+  "cap": "DE YONKERS A DISNEY",
+  "txt": "Tytla nació en 1904 en Yonkers, Nueva York, hijo de inmigrantes ucranianos. A los dieciséis años ya trabajaba en Paramount escribiendo los letreros de las películas mudas, y por eso lo apodaban Tytla el titulador. Y un dato más: en Famous Studios ayudó a crear a la pequeña Audrey. Pero esa es otra historia."
+ },
+ {
+  "src": [
+   "HH@230-300",
+   "HH@250-320"
+  ],
+  "label": "#4 HECTOR'S HECTIC LIFE (1948)",
+  "cap": "EL DIABLITO Y EL ANGELITO",
+  "txt": "Los cachorros lo rompen todo: la pecera, los regalos, el árbol. Y en una de las escenas más recordadas, a Héctor se le aparecen un diablito y un angelito, como su conciencia, discutiendo qué hacer con esos pequeños desastres. Al final, en la mañana de Navidad, los cuatro terminan juntos frente a la chimenea, junto a los calcetines navideños."
+ },
+ {
+  "src": [
+   "SD@25-90",
+   "SD@120-190"
+  ],
+  "label": "#3 SOMEWHERE IN DREAMLAND (1936)",
+  "cap": "DOS NIÑOS POBRES",
+  "txt": "Número tres. Somewhere in Dreamland, en algún lugar del país de los sueños, de 1936. Una tarde de invierno, dos hermanitos con la ropa rota arrastran un carrito juntando leña por el pueblo. Se detienen frente a la panadería, mirando los pasteles. El panadero sale a regalarles unos panecillos, pero cuando vuelve, los niños ya se fueron."
+ },
+ {
+  "src": [
+   "SD@120-190",
+   "SD@190-250"
+  ],
+  "label": "#3 SOMEWHERE IN DREAMLAND (1936)",
+  "cap": "PAN DURO Y AGUA",
+  "txt": "En casa, la cena es pan duro y agua. El niño dice que todavía tiene hambre, y su mamá, que no tiene nada más para darles, se pone a llorar. Entonces el niño dice que ya no tiene hambre, para consolarla. Es una escena muy triste para una caricatura, y muestra la época: la caricatura está ambientada en plena Gran Depresión."
+ },
+ {
+  "src": [
+   "SD@260-340",
+   "SD@330-410"
+  ],
+  "label": "#3 SOMEWHERE IN DREAMLAND (1936)",
+  "cap": "EL PAÍS DE LOS DULCES",
+  "txt": "Esa noche, los dos sueñan que llegan al país de los sueños: hay un carrusel hecho de pastel, campos donde crecen conos de helado y palomitas de maíz, juguetes, ropa nueva y dos camas enormes. Y al despertar, la sorpresa: la mesa de la cocina está llena de comida, con juguetes y ropa. El panadero, el sastre y el del mercado se pusieron de acuerdo para ayudarlos."
+ },
+ {
+  "src": [
+   "SD@410-490",
+   "SD@480-525"
+  ],
+  "label": "#3 SOMEWHERE IN DREAMLAND (1936)",
+  "cap": "TECHNICOLOR AL FIN",
+  "txt": "El final tiene un chiste: el niño se pincha con un tenedor para comprobar que no sigue soñando. Y un dato importante: esta fue la primera caricatura de Fleischer en Technicolor de tres colores, el proceso que antes solo podía usar Disney. La dirigió Dave Fleischer y la animaron Seymour Kneitel y Roland Crandall. En 2021 se restauró desde los negativos originales."
+ },
+ {
+  "src": [
+   "CC@60-140",
+   "CC@140-200"
+  ],
+  "label": "#2 CHRISTMAS COMES BUT ONCE A YEAR (1936)",
+  "cap": "EL ORFANATO",
+  "txt": "Número dos. Christmas Comes But Once a Year, la Navidad llega solo una vez al año, estrenada el cuatro de diciembre de 1936. En un orfanato, los niños se despiertan felices la mañana de Navidad. Corren a sus calcetines y sacan los juguetes. Pero son viejos, gastados y ya vienen rotos, y se deshacen en sus manos. Los huérfanos se ponen a llorar."
+ },
+ {
+  "src": [
+   "CC@170-240",
+   "CC@240-300"
+  ],
+  "label": "#2 CHRISTMAS COMES BUT ONCE A YEAR (1936)",
+  "cap": "EL PROFESOR GRAMPY",
+  "txt": "Afuera pasa el profesor Grampy, en un trineo con motor fuera de borda. Oye el llanto, se asoma por la ventana y se pone su gorro de pensar: un birrete con un foco encima. Cuando el foco se enciende, tiene una idea. Grampy era un personaje de las caricaturas de Betty Boop, un abuelito alegre que construía inventos con cosas de la casa."
+ },
+ {
+  "src": [
+   "CC@270-340",
+   "CC@300-370"
+  ],
+  "label": "#2 CHRISTMAS COMES BUT ONCE A YEAR (1936)",
+  "cap": "JUGUETES DE COCINA",
+  "txt": "Grampy se mete por la ventana de la cocina y fabrica juguetes nuevos con lo que encuentra: una tabla de lavar, una cortina enrollable, el mecanismo de un despertador. Y se disfraza de Santa Claus: botas hechas con tubos de estufa, un mantel rojo como chaqueta, una almohada de barriga y un marco de cuadro como hebilla."
+ },
+ {
+  "src": [
+   "CC@370-440",
+   "CC@440-490"
+  ],
+  "label": "#2 CHRISTMAS COMES BUT ONCE A YEAR (1936)",
+  "cap": "SU ÚNICO PROTAGÓNICO",
+  "txt": "Los niños bajan en trineo por la escalera, y Grampy arma un árbol de Navidad con paraguas verdes sobre un fonógrafo. Grampy apareció en nueve caricaturas de Betty Boop, y esta fue la única en la que salió sin ella. Y es posible que el personaje estuviera inspirado en Charles, el hermano inventor de Max Fleischer."
+ },
+ {
+  "src": [
+   "CC@30-60",
+   "CC@455-488"
+  ],
+  "label": "#2 CHRISTMAS COMES BUT ONCE A YEAR (1936)",
+  "cap": "PEE-WEE Y METV",
+  "txt": "Dos curiosidades. En 1988, una versión editada se mostró en el especial navideño de Pee-wee's Playhouse. Y en 2022 se restauró desde los negativos originales de Paramount, y se estrenó en televisión, en el programa Toon In with Me de MeTV, el veintiuno de diciembre. Además, su canción se volvió a usar en 1937, en un corto de Popeye para Año Nuevo."
+ },
+ {
+  "src": [
+   "RU@56-120",
+   "RU@100-170"
+  ],
+  "label": "#1 RUDOLPH (1948)",
+  "cap": "UN RENO DE TIENDA",
+  "txt": "Y el número uno. Rudolph the Red-Nosed Reindeer, Rodolfo el reno de la nariz roja, de 1948. Sí, este es el primer Rodolfo del cine, dieciséis años antes del famoso especial de televisión de 1964. Y su origen es sorprendente: Rodolfo no nació en una película ni en una canción, sino en un folleto de regalo de una tienda departamental."
+ },
+ {
+  "src": [
+   "RU@170-240",
+   "RU@240-300"
+  ],
+  "label": "#1 RUDOLPH (1948)",
+  "cap": "MONTGOMERY WARD, 1939",
+  "txt": "En 1939, la cadena de tiendas Montgomery Ward, de Chicago, le encargó a Robert L. May un cuento de Navidad para regalar a los niños. May pensó en llamarlo Rollo o Reginald, y se quedó con Rudolph. Eligió un reno porque a su hija le encantaban los ciervos del zoológico de Lincoln Park. El primer año, la tienda repartió dos millones cuatrocientos mil ejemplares."
+ },
+ {
+  "src": [
+   "RU@300-370",
+   "RU@360-430"
+  ],
+  "label": "#1 RUDOLPH (1948)",
+  "cap": "LA NARIZ ROJA",
+  "txt": "Y la nariz roja casi no pasa. En los años treinta, una nariz roja se asociaba con los borrachos, así que al principio rechazaron la idea. May le pidió a su amigo, el ilustrador Denver Gillen, que dibujara renos adorables, usando como modelos a los ciervos del zoológico. El personaje que dibujó convenció a los jefes. Según May, la idea le vino mirando la niebla del lago Míchigan."
+ },
+ {
+  "src": [
+   "RU@380-450",
+   "RU@420-480"
+  ],
+  "label": "#1 RUDOLPH (1948)",
+  "cap": "MAX FLEISCHER",
+  "txt": "La caricatura de 1948 la produjo y dirigió el mismísimo Max Fleischer, ya fuera de su antiguo estudio, para la productora Jam Handy. Se hizo para entretener a los niños que hacían fila para ver al Santa Claus de la tienda, y también se pasaba en los cines como anuncio de Montgomery Ward. Y la historia es la del cuento original: los renitos se burlan de Rodolfo, y en una noche de niebla Santa descubre su nariz brillante."
+ },
+ {
+  "src": [
+   "RU@56-120",
+   "RU@150-200"
+  ],
+  "label": "#1 RUDOLPH (1948)",
+  "cap": "EN TECHNICOLOR",
+  "txt": "Fíjate en los créditos del principio, decorados como esferas de un árbol de Navidad: dicen Saludos navideños de Montgomery Ward, una película de Jam Handy, en Technicolor. El cuento original es de Robert L. May, la adaptación de Joseph Stultz, la música de George Kleinsinger, y el narrador es Paul Wing. Todo eso, para una caricatura de apenas ocho minutos que nació como publicidad de una tienda."
+ },
+ {
+  "src": [
+   "RU@200-270",
+   "RU@270-330"
+  ],
+  "label": "#1 RUDOLPH (1948)",
+  "cap": "LA NOCHE DE NIEBLA",
+  "txt": "La historia de la caricatura sigue al cuento. En la noche de Navidad, una niebla espesa cubre el mundo. Santa casi choca con los árboles, con un avión y con los tejados. Pero al pasar por la casa de Rodolfo, ve una luz roja en su cuarto: es su nariz. Rodolfo le deja una nota a sus papás, diciendo que se fue a ayudar a Santa, y guía el trineo toda la noche. A la mañana siguiente, todo el pueblo lo recibe como un héroe."
+ },
+ {
+  "src": [
+   "RU@60-130",
+   "RU@200-270"
+  ],
+  "label": "#1 RUDOLPH (1948)",
+  "cap": "LA CANCIÓN LLEGÓ DESPUÉS",
+  "txt": "Lo más curioso: esta caricatura es anterior a la famosa canción. El cuñado de May, Johnny Marks, la escribió después, y la grabación de Gene Autry llegó al número uno en la Navidad de 1949 y vendió veinticinco millones de copias. La versión original de la caricatura empieza con Noche de paz. En 1951 se reestrenó con la canción nueva, y sin el nombre de la tienda."
+ },
+ {
+  "src": [
+   "CC@440-488",
+   "SD@480-525"
+  ],
+  "label": "NAVIDAD OLVIDADA",
+  "cap": "¿CUÁL ES TU FAVORITA?",
+  "txt": "Seis caricaturas navideñas olvidadas, de 1934 a 1949. Un genio que dejó a Disney, una canción para cantar en el cine, un director de Fantasía, dos niños pobres que sueñan con dulces, un abuelo inventor y el primer Rodolfo de la historia. Hay más, como The Shanty Where Santy Claus Lives, de 1932, pero esa no la mostramos por los estereotipos racistas de algunos de sus juguetes, típicos de su época."
+ },
+ {
+  "src": [
+   "RU@420-480",
+   "JF@440-495"
+  ],
+  "label": "NAVIDAD OLVIDADA",
+  "cap": "¡FELIZ NAVIDAD!",
+  "txt": "¿Cuál de estas caricaturas habías visto alguna vez? ¿Y cuál te gustaría ver completa? Cuéntanoslo en los comentarios. Si te gustó este viaje, suscríbete para descubrir más caricaturas olvidadas. Y desde aquí te deseamos una muy feliz Navidad. Porque, como cantaba Grampy, la Navidad llega solo una vez al año."
+ }
+]

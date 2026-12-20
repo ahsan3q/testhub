@@ -1,0 +1,5 @@
+SS santas-surprise-1947/Santa's Surprise (1947).mp4 @0+full (re-encoded 480p, muted)
+LD Little_Audrey_The_Lost_Dream_1949/Little_Audrey_The_Lost_Dream.avi @0+full
+TF noveltoon_tarts_and_flowers/noveltoon_tarts_and_flowers.mpeg @0+full
+GG little_audry_goofy_goofy_gander/little_audry_goofy_goofy_gander.mpeg @0+full
+SB little-audrey-shoots-birb-real/Song Of The Birds.mp4 @0+full -> SB_crop.mp4 crop=540:395:0:85 (removes TV channel "5" logo)
