@@ -1,0 +1,7 @@
+ZU zulu_20211129/Zulu.mp4 @0+221
+MK the-man-who-would-be-king-1975_202612/The Man Who Would Be King (1975).mp4 @3000+600
+AF alfie-1966_202612/Alfie 1966.mp4 @1500+600
+SL SleuthJosephL.Mankiewicz1972/Sleuth (Joseph L. Mankiewicz, 1972).mp4 @2400+600
+MB MuppetChristmasCarolBTS/The Making of The Muppet Christmas Carol.ia.mp4 @0+755
+MT the-muppet-christmas-carol-1992-home-video-trailer/The Muppet Christmas Carol (1992) Home Video Trailer.mp4 @0+93
+SL crop=640:262:0:70 (burned-in subtitles removed) -> src/SL_crop.mp4
