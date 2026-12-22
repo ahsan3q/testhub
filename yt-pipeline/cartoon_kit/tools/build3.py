@@ -16,7 +16,7 @@ Manual controls (optional, per segment in script.json):
   "popup": "TEXT" | false                         kinetic pop-up text (default = "cap")
   "pause": 0.6                                    extra silence after the segment
 Global (optional) <project>/edit.json:
-  {"subs": true, "popups": true, "grade": true, "music": 0.20, "parallax_every": 4,
+  {"subs": true, "popups": true, "grade": true, "music": 0.03, "parallax_every": 4,
    "title_hook": true, "vignette": true, "leaks": true}
 Timeline: the computed plan is written to build/timeline.json; to edit clips/timing by hand,
 copy it to <project>/timeline.json, change entries (src/start/d/layout/speed/transition) and re-run.
@@ -33,7 +33,7 @@ MAXSRC = 4.9   # max continuous seconds of any source clip
 random.seed(11)
 seg = json.load(open(f"{P}/script.json"))
 meta = json.load(open(f"{P}/meta.json")) if os.path.exists(f"{P}/meta.json") else {}
-ED = dict(subs=True, popups=True, grade=True, music=0.20, parallax_every=4, title_hook=True, vignette=True, leaks=True)
+ED = dict(subs=True, popups=True, grade=True, music=0.03, parallax_every=4, title_hook=True, vignette=True, leaks=True)
 if os.path.exists(f"{P}/edit.json"): ED.update(json.load(open(f"{P}/edit.json")))
 B = f"{P}/build3"; os.makedirs(f"{B}/shots", exist_ok=True); os.makedirs(f"{B}/ovl", exist_ok=True)
 
