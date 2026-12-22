@@ -1,0 +1,16 @@
+SN SnagglepussEpisode032ChargeThatLion/Snagglepuss Episode 032 Charge That Lion.mp4 @0+436
+HK hokey-dokey/Hokey Dokey.mp4 @0+435
+TC top-cat-choo-choos-romance-syndication-print/Top Cat - 11. Choo Choo's Romance (Syndication Print).mp4 @20+600
+TS Top-Cat-Sgt.-Top-Cat-Boomerang-Airing/vlc-record-2023-12-22-18h31m29s-12784-.mp4 @60+600
+MJ mister-jaw-14-moulin-rogues/MisterJaw 01 Easy Come Easy Go.mp4 @0+361
+FL s-01-e-01-invencoes-de-marido/S01E01 - Invenções de Marido.mp4 @40+800
+JJ Jabberjaw-The-Piranha-Plot-Boomerang-Airing/Untitled.mp4 @0+600
+SB speed_buggy_Lando18/E01 (Speed Buggy Went That-a-Way).mp4 @0+600
+MZ MazingerZ01/Mazinger Z - 01.mp4 @0+600
+TK robot-taekwon-v-raw/Robot Taekwon V (Raw).mp4 @600+900
+GB challenge-of-the-gobots/GOBOTS - Challenge of the GoBots (1984)/01 Battle For Gobotron .mp4 @0+700
+SG spacegundamv/Space Gundam V.mp4 @600+800
+# crops: TS crop 636:388:109:0 (pillarbox + Boomerang logo) -> TS_crop.mp4; JJ crop 596:470:116:4 (pillarbox + Boomerang logo + overlay text) -> JJ_crop.mp4
+TV robot-taekwon-v-raw/Robot Taekwon V (Raw).mp4 @2700+420
+MY MazingerZ01/Mazinger Z - 01.mp4 @880+420
+SH spacegundamv/Space Gundam V.mp4 @2600+420
