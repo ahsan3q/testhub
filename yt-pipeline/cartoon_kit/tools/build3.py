@@ -16,7 +16,7 @@ Manual controls (optional, per segment in script.json):
   "popup": "TEXT" | false                         kinetic pop-up text (default = "cap")
   "pause": 0.6                                    extra silence after the segment
 Global (optional) <project>/edit.json:
-  {"subs": true, "popups": true, "grade": true, "music": 0.03, "parallax_every": 4,
+  {"subs": true, "popups": true, "grade": true, "music": 0.0, "sfx": 0.4, "parallax_every": 4,
    "title_hook": true, "vignette": true, "leaks": true}
 Timeline: the computed plan is written to build/timeline.json; to edit clips/timing by hand,
 copy it to <project>/timeline.json, change entries (src/start/d/layout/speed/transition) and re-run.
@@ -33,7 +33,7 @@ MAXSRC = 4.9   # max continuous seconds of any source clip
 random.seed(11)
 seg = json.load(open(f"{P}/script.json"))
 meta = json.load(open(f"{P}/meta.json")) if os.path.exists(f"{P}/meta.json") else {}
-ED = dict(subs=True, popups=True, grade=True, music=0.03, parallax_every=4, title_hook=True, vignette=True, leaks=True)
+ED = dict(subs=True, popups=True, grade=True, music=0.0, sfx=0.4, parallax_every=4, title_hook=True, vignette=True, leaks=True)
 if os.path.exists(f"{P}/edit.json"): ED.update(json.load(open(f"{P}/edit.json")))
 B = f"{P}/build3"; os.makedirs(f"{B}/shots", exist_ok=True); os.makedirs(f"{B}/ovl", exist_ok=True)
 
@@ -402,6 +402,7 @@ ins, flt = [], []; n = 0; vo_lbl, sfx_lbl = [], []
 VOCHAIN = "highpass=f=75,afftdn=nf=-28,equalizer=f=200:t=q:w=1:g=-2,equalizer=f=3500:t=q:w=1.2:g=2.5,deesser=i=0.35,acompressor=threshold=-20dB:ratio=3:attack=8:release=120:makeup=2"
 def add(path, vol, at, lbl, extra=""):
     global n
+    if lbl[0] != "v": vol = round(vol * float(ED.get("sfx", 0.4)), 3)  # SFX level scale
     ins.extend(["-i", path]); dl = int(max(0, at) * 1000)
     flt.append(f"[{n}:a]aresample=44100{extra},volume={vol},adelay={dl}|{dl}[{lbl}]"); n += 1; return f"[{lbl}]"
 for i, s in enumerate(seg):
@@ -424,7 +425,7 @@ _mf = f"{A}/music_{_mt}.wav" if os.path.exists(f"{A}/music_{_mt}.wav") else f"{A
 ins.extend(["-stream_loop", "-1", "-i", _mf])
 flt.append(f"[{n}:a]aresample=44100,atrim=0:{TOTAL:.2f},volume='{ED['music']}*max(0.5,{lv})':eval=frame,afade=t=in:d=1.5,afade=t=out:st={TOTAL-3:.2f}:d=3[mus0]"); n += 1
 ins.extend(["-stream_loop", "-1", "-i", f"{A}/ambient.wav"])
-flt.append(f"[{n}:a]aresample=44100,atrim=0:{TOTAL:.2f},volume=0.5[amb]"); n += 1
+flt.append(f"[{n}:a]aresample=44100,atrim=0:{TOTAL:.2f},volume={0.5*float(ED.get('sfx', 0.4)):.3f}[amb]"); n += 1
 flt.append(f"{''.join(vo_lbl)}amix=inputs={len(vo_lbl)}:normalize=0,asplit=2[vob][key]")
 flt.append("[mus0][key]sidechaincompress=threshold=0.04:ratio=5:attack=25:release=450:makeup=1[mus]")
 flt.append(f"[vob][mus][amb]{''.join(sfx_lbl)}amix=inputs={3 + len(sfx_lbl)}:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=9[a]")
