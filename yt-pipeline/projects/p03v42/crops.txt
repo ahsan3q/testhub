@@ -1,0 +1,4 @@
+DA crop=640:380:0:100
+DB crop=480:278:0:82 (of 480x360 original)
+TA crop=640:360:0:0
+TB crop=600:340:20:12
