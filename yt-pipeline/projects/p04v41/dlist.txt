@@ -1,0 +1,11 @@
+SD|FleischersColorClassics|9 - Somewhere in Dreamland (January 17, 1936).mp4
+SB|FleischersColorClassics|4 - The Song of the Birds (March 1, 1935).mp4
+CH|FleischersColorClassics|11 - The Cobweb Hotel (May 15, 1936).mp4
+PS|FleischersColorClassics|14 - Play Safe (October 16, 1936).mp4
+EF|FleischersColorClassics|20 - Educated Fish (October 29, 1937).mp4
+HS|FleischersColorClassics|24 - Hunky & Spunky (June 24, 1938).mp4
+AP|FleischersColorClassics|32 - Ants In the Plants (March 15, 1940).mp4
+CC|FleischersColorClassics|15 - Christmas Comes But Once a Year (December 4, 1936).mp4
+GH|FleischersColorClassics|12 - Greedy Humpty Dumpty (July 10, 1936).mp4
+EN|FleischersColorClassics|3 - An Elephant Never Forgets (January 2, 1935).mp4
+VH|FleischersColorClassics|36 - Vitamin Hay (August 22, 1941).mp4
