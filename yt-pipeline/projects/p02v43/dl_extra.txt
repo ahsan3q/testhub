@@ -1,0 +1,20 @@
+MF magnum-force/Magnum Force.ia.mp4 @0+137
+EA escape-from-alcatraz-1979-trailer/Escape-from-alcatraz_1979_trailer.mp4 @0+161
+FD a-fistful-of-dollars-1964-trailer/A-fistful-of-dollars_1964_trailer.mp4 @0+219
+FM for-a-few-dollars-more-1965/For-a-few-dollars-more_1965.mp4 @0+219
+BB clint-eastwood-bbc-2-season-20000/Clint Eastwood BBC 2 Season 20000.ia.mp4 @0+40
+RW rawhide-intro-season-2-1959-1960-itv-airing/Rawhide Intro (Season 2, 1959-1960) (ITV Airing).mp4 @0+66
+PR pale-rider/Pale Rider.mp4 @0+97
+HH hang-em-high_202108/Hang ’Em High.ia.mp4 @0+140
+CM youtube-tcO72fyAw84/tcO72fyAw84.mp4 @0+157
+RJ youtube-y5lYpS6GeYc/y5lYpS6GeYc.mp4 @0+138
+GT GranTorino/gran_torino_512kb.mp4 @0+203
+MB vm1776638/Trailer.mp4 @0+144
+BN the-bridges-of-madison-county-1995/The Bridges of Madison County (1995).mp4 @4200+150
+BM the-bridges-of-madison-county-1995/The Bridges of Madison County (1995).mp4 @1500+150
+LI LettersFromIwoJimaTrailer/LettersFromIwoJimaTrailer.mp4 @0+151
+MB crop=600:330:125:20 (letterbox + burned-in Spanish subtitles removed)
+BB crop=520:390:78:0 (BBC Two logo removed)
+RW crop=340:245:30:0 (LWT/ITV logo removed)
+DROPPED: GT (car video, not the film), LI (burned-in subtitles)
+# ranges hand-checked against dense contact sheets (title cards, MPA/studio cards, end promos, MF 12-30 bikini/nudity, EA 54-66 shower, HH nooses/hanging excluded)
