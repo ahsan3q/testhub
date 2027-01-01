@@ -1,0 +1,4 @@
+{"layout":"triptych","band":"white","band_h":150,"size":124,
+ "panels":[{"img":"p03v42/cand/t_FZ_333.png","cx":0.5,"cy":0.45,"zoom":1.0,"word":"NADIE","wc":"k"},
+           {"img":"p03v42/cand/t_SC_91.png","cx":0.5,"cy":0.55,"zoom":1.05,"sat":1.1,"word":"LOS","wc":"k"},
+           {"img":"p03v42/cand/t_KB_265.png","cx":0.45,"cy":0.45,"zoom":1.0,"word":"QUERÍA","wc":"r"}]}

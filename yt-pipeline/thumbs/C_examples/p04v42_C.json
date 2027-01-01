@@ -1,0 +1,4 @@
+{"layout":"cards","bg":[215,25,25],
+ "cards":[{"img":"p03v42/cand/t_FZ_640.png","cx":0.5,"cy":0.4,"zoom":1.0,"x":40,"y":50,"w":480,"h":400,"rot":4},
+          {"img":"p04v42/thumb/fr_WW_102.png","cx":0.5,"cy":0.45,"zoom":1.1,"sat":1.0,"x":690,"y":30,"w":530,"h":420,"rot":-3,"label":"1940"}],
+ "lines":[["ANTES DE FRED","y"]],"size":150,"arrow":[520,250,700,250]}
