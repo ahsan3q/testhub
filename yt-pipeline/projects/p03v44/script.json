@@ -1,0 +1,326 @@
+[
+ {
+  "src": [
+   "OP@8-28",
+   "LA@16-56"
+  ],
+  "label": "JONNY QUEST (1964)",
+  "cap": "15 DATOS RAROS",
+  "txt": "Un niño rubio, un papá científico, un guardaespaldas experto en judo, un hermano adoptivo y un perrito blanco con una mancha negra en los ojos. Y una música de entrada que todavía hoy te pone la piel de gallina. Si creciste viendo Jonny Quest, hoy te traigo quince datos raros de esta caricatura de 1964 que casi nadie conoce."
+ },
+ {
+  "src": [
+   "AS@16-56",
+   "IM@16-56"
+  ],
+  "label": "JONNY QUEST (1964)",
+  "cap": "DEL 15 AL 1",
+  "txt": "Todos los datos vienen de fuentes documentadas, y algunos te van a sorprender. Vamos del quince al uno. Y quédate hasta el final, porque el dato número uno explica cómo una serie que duró una sola temporada se negó a morir durante más de sesenta años, con regresos, películas, parodias y hasta una aparición en una película de Pixar."
+ },
+ {
+  "src": [
+   "RS@16-56",
+   "SC@16-56"
+  ],
+  "label": "ANTES DE EMPEZAR",
+  "cap": "HANNA-BARBERA, 1964",
+  "txt": "Primero, el contexto. Jonny Quest la produjo Hanna-Barbera, el mismo estudio de Los Picapiedra y Los Supersónicos. Pero esta serie era completamente diferente. Tenía dibujos más realistas, personajes humanos y aventuras de verdad, inspiradas en las radionovelas y en los cómics de acción. Fue la primera de las series de aventuras del estudio, antes de Space Ghost, Los Herculoides o Birdman."
+ },
+ {
+  "src": [
+   "SK@142-182",
+   "IM@106-146"
+  ],
+  "label": "ANTES DE EMPEZAR",
+  "cap": "EL EQUIPO QUEST",
+  "txt": "Y el equipo era inolvidable. Jonny era un niño estadounidense de once años que había perdido a su mamá. No le gustaba mucho la escuela, pero era inteligente, valiente y sabía judo y buceo. Vivía con su papá, el científico Benton Quest, en una casa en una isla de los Cayos de Florida llamada Palm Key. Desde ahí salían a recorrer el mundo investigando misterios científicos, que casi siempre terminaban siendo obra de algún villano."
+ },
+ {
+  "src": [
+   "LA@106-125",
+   "SK@232-272"
+  ],
+  "label": "#15 IBA A SER OTRA SERIE",
+  "cap": "JACK ARMSTRONG",
+  "txt": "Número quince: Jonny Quest iba a ser la serie de otro personaje. El dibujante Doug Wildey llegó a Hanna-Barbera, y el estudio le pidió diseñar una serie de Jack Armstrong, un héroe muy famoso de la radio estadounidense. Wildey preparó una presentación completa, con dibujos e inventos. Pero Hanna-Barbera no pudo, o no quiso, conseguir los derechos del personaje."
+ },
+ {
+  "src": [
+   "FV@16-56",
+   "AS@106-146"
+  ],
+  "label": "#15 IBA A SER OTRA SERIE",
+  "cap": "ESCRITA EN UNA NOCHE",
+  "txt": "Así que el estudio le pidió a Wildey que rehiciera la idea con personajes nuevos. Y según él mismo contó, se fue a su casa y escribió Jonny Quest esa misma noche, y dijo que no fue tan difícil. Para inspirarse usó películas de aventuras con niños, como las de Jackie Cooper, y la tira cómica Terry y los piratas, de Milton Caniff."
+ },
+ {
+  "src": [
+   "WT@16-37",
+   "RS@106-146"
+  ],
+  "label": "#14 LA CULPA FUE DE 007",
+  "cap": "DR. NO",
+  "txt": "Número catorce: James Bond metió la mano en Jonny Quest. Por petición del estudio, Wildey también se inspiró en la película Dr. No, la primera de 007. Según contó en 1986, Joseph Barbera había visto esa película y quería meter cosas como los números de agente secreto. Y así fue: uno de los títulos de trabajo de la serie fue Quest File 037, el archivo 037."
+ },
+ {
+  "src": [
+   "PB@16-56",
+   "SC@106-146"
+  ],
+  "label": "#14 LA CULPA FUE DE 007",
+  "cap": "SACADO DEL DIRECTORIO",
+  "txt": "Wildey contó que ese número era el nombre clave del papá, el doctor Quest, como científico del gobierno, pero que después lo quitaron porque no funcionó. Otro título de trabajo fue La saga de Chip Baloo, que según él nunca fue en serio. ¿Y el apellido Quest? Se eligió de un directorio telefónico, porque en inglés significa búsqueda y sonaba a aventura. Pero la idea del agente secreto se quedó: Race Bannon, el guardaespaldas, trabajaba para una agencia de espionaje llamada Inteligencia Uno."
+ },
+ {
+  "src": [
+   "IM@196-232",
+   "LA@180-220"
+  ],
+  "label": "#13 INVENTOS DEL FUTURO",
+  "cap": "LEYENDO REVISTAS",
+  "txt": "Número trece: los aparatos de la serie salieron de revistas de ciencia. Para su presentación, Wildey revisó revistas como Popular Science, Popular Mechanics y Science Digest, tratando de imaginar lo que existiría unos diez años después. Así inventó o actualizó aparatos como un deslizador para la nieve y lanchas con hidroalas, que en la serie parecían sacados del futuro."
+ },
+ {
+  "src": [
+   "AS@196-236",
+   "FV@106-146"
+  ],
+  "label": "#13 INVENTOS DEL FUTURO",
+  "cap": "CIENCIA FICCIÓN REAL",
+  "txt": "Por eso Jonny Quest se sentía tan moderna. En lugar de magia, los problemas se resolvían con aviones, radares, robots, rayos láser y satélites. El doctor Benton Quest era considerado uno de los tres mejores científicos del mundo, trabajaba para el gobierno de Estados Unidos, y los villanos iban desde robots espías y monstruos eléctricos hasta reptiles voladores prehistóricos."
+ },
+ {
+  "src": [
+   "SC@196-236",
+   "PB@106-146"
+  ],
+  "label": "#12 EN HORARIO ESTELAR",
+  "cap": "VIERNES, 7:30 P.M.",
+  "txt": "Número doce: no era una caricatura de sábado por la mañana. Jonny Quest se estrenó en la cadena ABC el viernes 18 de septiembre de 1964, a las siete y media de la noche, en horario estelar, igual que Los Picapiedra años antes. Se transmitió hasta el 11 de marzo de 1965, y fue un éxito casi inmediato, tanto con la crítica como en el rating."
+ },
+ {
+  "src": [
+   "SK@322-362",
+   "WT@103-143"
+  ],
+  "label": "#12 EN HORARIO ESTELAR",
+  "cap": "PARA TODA LA FAMILIA",
+  "txt": "Esto explica por qué sus historias eran tan serias. Había espías, contrabandistas, piratas y científicos malvados, con peligros reales y sin chistes de relleno. La serie estaba pensada para que la vieran niños y adultos juntos, en la hora de la cena. Y esa seriedad fue justamente lo que la volvió tan especial, y también lo que después le causó problemas."
+ },
+ {
+  "src": [
+   "RS@196-236",
+   "PB@196-236"
+  ],
+  "label": "#11 SOLO 26 EPISODIOS",
+  "cap": "DEMASIADO CARA",
+  "txt": "Número once: fue un éxito y aun así la cancelaron. La serie original tuvo solo una temporada, con veintiséis episodios. ¿La razón? Sus altos costos de producción. Los dibujos realistas, los fondos detallados y la animación de acción costaban mucho más que las caricaturas normales del estudio. Y mantener ese nivel de calidad hacía que cada episodio fuera carísimo."
+ },
+ {
+  "src": [
+   "FV@196-236",
+   "IM@305-345"
+  ],
+  "label": "#11 SOLO 26 EPISODIOS",
+  "cap": "LA CADENA DIJO QUE NO",
+  "txt": "Según Iwao Takamoto, que trabajó en la serie, William Hanna sí quería hacer más episodios, y le presentó a la cadena ABC los presupuestos para una segunda temporada. Pero la cadena no quiso comprometerse con un costo tan alto y no ordenó más capítulos. Como pasó con Viaje a las Estrellas, nadie imaginaba todavía lo rentable que sería la serie en repeticiones."
+ },
+ {
+  "src": [
+   "LA@270-310",
+   "AS@286-326"
+  ],
+  "label": "#10 LAS TRES CADENAS",
+  "cap": "ABC, CBS Y NBC",
+  "txt": "Número diez: Jonny Quest pasó por todas las grandes cadenas de Estados Unidos. Después de ABC, se repitió los sábados por la mañana en CBS, de 1967 a 1970. Luego regresó a ABC, de 1970 a 1972. Y en 1979, NBC compró los derechos y la transmitió en su programación de los sábados. Junto con Los Supersónicos, es de las pocas series que estuvieron en las tres cadenas. Y desde 2024, sus repeticiones se transmiten en el canal MeTV Toons."
+ },
+ {
+  "src": [
+   "WT@193-233",
+   "SK@412-432"
+  ],
+  "label": "#10 LAS TRES CADENAS",
+  "cap": "UN ANILLO SECRETO",
+  "txt": "Y mientras tanto, la serie vendía de todo: juegos de mesa, rompecabezas, libros para colorear y hasta proyectores de juguete. El producto más curioso fue un anillo con código secreto que regalaba la marca de tenis PF Flyers. Tenía lupa, luz de señales y un compartimento escondido. Y si descifrabas el código del anillo, el mensaje oculto era: usa PF, es decir, compra esos tenis."
+ },
+ {
+  "src": [
+   "SC@286-326",
+   "RS@286-326"
+  ],
+  "label": "#9 SU CREADOR NO FUE EL CREADOR",
+  "cap": "UNA IDEA DE…",
+  "txt": "Número nueve: el creador de Jonny Quest peleó por su propio crédito. Doug Wildey contó que Hanna-Barbera se negó a darle el crédito de creador de la serie. Después de discutirlo, según él, llegaron a un acuerdo: en pantalla diría basado en una idea creada por Doug Wildey. Y ese fue todo su crédito, aunque fue él quien diseñó el mundo y a casi todos los personajes."
+ },
+ {
+  "src": [
+   "PB@286-326",
+   "LA@360-400"
+  ],
+  "label": "#9 SU CREADOR NO FUE EL CREADOR",
+  "cap": "VOLVIÓ EN CÓMIC",
+  "txt": "Wildey siguió trabajando en animación, en series como Los Herculoides y, años después, en Centurions. Pero nunca se olvidó de su personaje más famoso. En 1986 regresó a Jonny Quest escribiendo y dibujando un cómic de la serie para la editorial Comico. Doug Wildey murió el 4 de octubre de 1994, y hoy se le reconoce como el verdadero cocreador de la serie."
+ },
+ {
+  "src": [
+   "IM@395-435",
+   "WT@283-323"
+  ],
+  "label": "#8 EL PERRO QUE IBA A SER MONO",
+  "cap": "BANDIT",
+  "txt": "Número ocho: Bandit casi no existió. Wildey quería que la mascota de Jonny fuera un mono, pero Hanna-Barbera no lo aceptó. Así nació Bandit, un perro blanco con manchas negras alrededor de los ojos, como un antifaz de ladrón, y por eso su nombre, que significa bandido. Y curiosamente, Bandit no lo diseñó Wildey, sino el animador Dick Bickenbach."
+ },
+ {
+  "src": [
+   "AS@376-416",
+   "SC@376-416"
+  ],
+  "label": "#8 EL PERRO QUE IBA A SER MONO",
+  "cap": "NO ERA BULLDOG",
+  "txt": "Según Wildey, Bandit debía ser un bulldog, pero se parece más a un Boston terrier. Y a diferencia de Scooby-Doo o Huckleberry Hound, Bandit no habla ni camina en dos patas: es un perro normal, aunque parece entender todo. Sus ladridos los hacía Don Messick, el mismo actor que después le daría la voz a Scooby-Doo, mezclados con la grabación de un perro real."
+ },
+ {
+  "src": [
+   "RS@408-440",
+   "FV@286-326"
+  ],
+  "label": "#7 UN FINAL CON OTRO HÉROE",
+  "cap": "EL PILOTO PERDIDO",
+  "txt": "Número siete: en los créditos finales aparecía otra serie. Hanna-Barbera había filmado un piloto de prueba de Jack Armstrong, la serie que nunca se hizo. Esas escenas no aparecen en ningún episodio, pero sí se colaron en los créditos de cierre de Jonny Quest. Así que en el final de cada capítulo veías, sin saberlo, a otros dos personajes escapando en un aerodeslizador."
+ },
+ {
+  "src": [
+   "SK@502-532",
+   "PB@376-416"
+  ],
+  "label": "#7 UN FINAL CON OTRO HÉROE",
+  "cap": "CRÉDITOS EQUIVOCADOS",
+  "txt": "Ese piloto de prueba, junto con dibujos y guiones ilustrados de Wildey, fue lo que se usó para venderle la serie a la cadena ABC y a los patrocinadores. Y hay otro detalle raro con los créditos: en la colección en DVD de 2004, casi todos los episodios tienen los créditos de cierre equivocados, con nombres que no corresponden a cada capítulo."
+ },
+ {
+  "src": [
+   "RS@505-545",
+   "IM@485-525"
+  ],
+  "label": "#6 LA VOZ DE JONNY",
+  "cap": "TIM MATHESON",
+  "txt": "Número seis: la voz de Jonny se volvió estrella de Hollywood. A Jonny lo interpretó Tim Matheson, que en 1964 era un actor adolescente. Años después fue Otter, uno de los protagonistas de la comedia Animal House, de 1978, trabajó con Steven Spielberg en la película 1941, y en 1980 hizo audición para ser Indiana Jones, un papel que finalmente ganó Harrison Ford. Matheson nació el 31 de diciembre de 1947, así que tenía apenas dieciséis años cuando se estrenó la serie."
+ },
+ {
+  "src": [
+   "LA@450-465",
+   "WT@373-413"
+  ],
+  "label": "#6 LA VOZ DE JONNY",
+  "cap": "EL VICEPRESIDENTE",
+  "txt": "Más tarde, Tim Matheson fue el vicepresidente John Hoynes en la serie The West Wing, un papel que le dio dos nominaciones al Emmy. Y el papá de Jonny también tuvo una historia curiosa: al doctor Quest lo interpretó John Stephenson en cinco episodios, y en el resto de la serie lo hizo Don Messick, el mismo actor de los ladridos de Bandit y de Scooby-Doo."
+ },
+ {
+  "src": [
+   "SC@485-525",
+   "AS@466-506"
+  ],
+  "label": "#5 LA VOZ DE HADJI",
+  "cap": "DANNY BRAVO",
+  "txt": "Número cinco: la voz de Hadji estuvo en Los siete magníficos. Hadji, el hermano adoptivo y mejor amigo de Jonny, tenía la voz de Danny Bravo, cuyo nombre real era Daniel Zaldívar, nacido en Los Ángeles en 1948. Antes de la serie, tuvo un pequeño papel en el clásico western Los siete magníficos, de 1960, y protagonizó la película For the Love of Mike."
+ },
+ {
+  "src": [
+   "FV@376-416",
+   "RS@61-101"
+  ],
+  "label": "#5 LA VOZ DE HADJI",
+  "cap": "ADIÓS EN 2025",
+  "txt": "En la historia, Hadji es un niño huérfano que salva la vida del doctor Quest y termina adoptado por él, convirtiéndose en hermano de Jonny. Los dos son inseparables, los dos saben judo y se meten juntos en problemas. Danny Bravo es recordado sobre todo por ese personaje. Murió el 30 de octubre de 2025, a los setenta y siete años."
+ },
+ {
+  "src": [
+   "OP@33-53",
+   "SK@232-272"
+  ],
+  "label": "#4 LA MÚSICA",
+  "cap": "HOYT CURTIN",
+  "txt": "Número cuatro: el tema de Jonny Quest era una tortura para los músicos. Lo compuso Hoyt Curtin, el autor de los temas de Los Picapiedra, Los Supersónicos y Los Pitufos. Se grabó en los estudios RCA de Hollywood con una banda de jazz completa: cuatro trompetas, seis trombones, cinco instrumentos de viento y una sección rítmica con percusión."
+ },
+ {
+  "src": [
+   "PB@466-492",
+   "OP@8-28"
+  ],
+  "label": "#4 LA MÚSICA",
+  "cap": "MI BEMOL MENOR",
+  "txt": "Curtin contó que escribió el tema en una tonalidad asesina, mi bemol menor, porque él tocaba trombón y sabía que esas posiciones eran las más difíciles. Dijo que los trombonistas se mataban en la grabación porque nadie quería equivocarse. Y según Curtin, su pianista Jack Cookerly armó para la serie un sintetizador casero con cajas de naranjas, un teclado y miles de tubos al vacío."
+ },
+ {
+  "src": [
+   "WT@463-503",
+   "LA@520-560"
+  ],
+  "label": "#3 RACE BANNON",
+  "cap": "EL GUARDAESPALDAS",
+  "txt": "Número tres: Race Bannon era un agente secreto con nombre prestado. Race era el agente de Inteligencia Uno asignado para cuidar a Jonny las veinticuatro horas del día, como maestro, compañero y guardián. Su diseño se basó en el actor Jeff Chandler, y no era solo un guardaespaldas: tenía cinta negra de tercer grado en judo y también era piloto."
+ },
+ {
+  "src": [
+   "IM@575-595",
+   "SC@575-595"
+  ],
+  "label": "#3 RACE BANNON",
+  "cap": "DOS TIRAS EN UNA",
+  "txt": "¿Y su nombre? Salió de dos tiras cómicas que Wildey había propuesto antes de la serie. Una tenía un personaje llamado Race Dunhill, y la otra uno llamado Stretch Bannon. Wildey juntó los dos y así nació Race Bannon. Y según su biografía de personaje, Race nació en Wilmette, Illinois, hijo de John y Sarah Bannon."
+ },
+ {
+  "src": [
+   "AS@556-595",
+   "PB@551-591"
+  ],
+  "label": "#2 LA CENSURA",
+  "cap": "FALTABAN 5 MINUTOS",
+  "txt": "Número dos: durante años viste una versión recortada. Como la serie era muy intensa para la televisión infantil, con armas y peligros reales, las repeticiones se editaron. En los años ochenta, cuando se transmitía dentro de un paquete de Hanna-Barbera, a cada episodio le faltaban unos cinco minutos, quitados por tiempo y por contenido. Y la edición en DVD de 2004 también tenía escenas editadas."
+ },
+ {
+  "src": [
+   "SK@322-362",
+   "FV@61-101"
+  ],
+  "label": "#2 LA CENSURA",
+  "cap": "SIN CORTES EN 2019",
+  "txt": "Tuvieron que pasar más de cincuenta años para ver la serie completa. En junio de 2019 salió por primera vez en Blu-ray, con una nueva remasterización en alta definición, y esta vez los episodios se presentaron sin ediciones y sin censura. Se restauraron los diálogos que faltaban en el DVD, aunque algunos problemas de audio siguieron ahí."
+ },
+ {
+  "src": [
+   "RS@151-191",
+   "WT@553-593"
+  ],
+  "label": "#1 SE NEGÓ A MORIR",
+  "cap": "1986: NUEVOS EPISODIOS",
+  "txt": "Y el número uno: Jonny Quest volvió una y otra vez. Después de veinte años de repeticiones, en 1986 se hicieron trece episodios nuevos, que funcionaron casi como una segunda temporada, con nuevas voces como Scott Menville y Rob Paulsen. Joseph Barbera contó que desde 1984 seis compañías distintas le habían ofrecido hacer una serie o una película de acción real. Esos trece episodios se pueden ver como la segunda temporada que nunca llegó en los años sesenta."
+ },
+ {
+  "src": [
+   "LA@61-101",
+   "IM@106-146"
+  ],
+  "label": "#1 SE NEGÓ A MORIR",
+  "cap": "21 VECES POR SEMANA",
+  "txt": "En los noventa llegaron dos películas para televisión y una serie nueva, The Real Adventures of Jonny Quest, con escenas en computadora. Turner la estrenó en 1996 en tres canales a la vez, veintiuna veces por semana. La película de acción real del director Richard Donner nunca se filmó. Pero Jonny apareció en Harvey Birdman, en Jellystone, y hasta en Los Increíbles 2."
+ },
+ {
+  "src": [
+   "FV@151-191",
+   "PB@106-146"
+  ],
+  "label": "#1 SE NEGÓ A MORIR",
+  "cap": "LA PARODIA",
+  "txt": "Y quizá el homenaje más famoso es una burla. La serie animada The Venture Bros., de Adult Swim, se desarrolló como una parodia de Jonny Quest y de otras series de aventuras parecidas, y usó a los personajes originales, o versiones apenas disfrazadas de ellos, como invitados. Y en 2015, Jonny y su equipo hasta se juntaron con Tom y Jerry en una película llamada Tom and Jerry: Spy Quest."
+ },
+ {
+  "src": [
+   "OP@33-53",
+   "SC@106-146"
+  ],
+  "label": "JONNY QUEST (1964)",
+  "cap": "¿CUÁL NO SABÍAS?",
+  "txt": "Así que ya lo sabes: una serie que iba a ser de otro héroe, un título inspirado en James Bond, un perro que iba a ser mono, un tema musical que torturaba a los trombonistas, y solo veintiséis episodios que siguen vivos sesenta años después. ¿Cuál de estos quince datos no conocías? Cuéntamelo en los comentarios. Y si te gustó, suscríbete para más datos raros de las caricaturas clásicas. ¡Nos vemos en la próxima aventura!"
+ }
+]
