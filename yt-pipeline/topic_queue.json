@@ -11,7 +11,8 @@
    "title": "Cuando a las Leyendas de Hollywood les Preguntaron por Charles Bronson",
    "topic": "Charles Bronson",
    "evidence": "TheBlehBlehBlehs ~3.0M/21d; DiamondTimes 205K = 62x; Legado Oculto (ES) 461K",
-   "footage": "archive.org trailers: Death Wish (1974), The Magnificent Seven, The Great Escape trailers; short muted clips"
+   "footage": "archive.org trailers: Death Wish (1974), The Magnificent Seven, The Great Escape trailers; short muted clips",
+   "used": "p02v44"
   },
   {
    "title": "Cuando a las Leyendas de Hollywood les Preguntaron por Tom Hardy",
@@ -67,13 +68,15 @@
    "title": "¿Por Qué ODIAMOS a Scrappy-Doo pero AMAMOS a Scooby?",
    "topic": "character-psychology comparison format",
    "evidence": "LearnTheLore Español '¿Por qué ODIAMOS a Lisa pero AMAMOS a Anais?' 1.3M = 684x",
-   "footage": "short transformed Scooby-Doo (1969) / Scrappy (1979) clips from archive.org; zoom/crop + commentary"
+   "footage": "short transformed Scooby-Doo (1969) / Scrappy (1979) clips from archive.org; zoom/crop + commentary",
+   "skipped": "overlaps p03v42"
   },
   {
    "title": "Cuando el Personaje CALLADO por Fin Explota: Caricaturas Clásicas",
    "topic": "quiet character snaps moments",
    "evidence": "LearnTheLore Español 659K = 347x",
-   "footage": "short clips: Droopy, Goofy, Muttley, Jerry etc.; use PD ones first (Fleischer/Famous, Felix)"
+   "footage": "short clips: Droopy, Goofy, Muttley, Jerry etc.; use PD ones first (Fleischer/Famous, Felix)",
+   "skipped": "not sourceable (mixed rights)"
   },
   {
    "title": "Speed Racer (1967): 15 Datos RAROS que No Sabías",
@@ -86,7 +89,8 @@
    "title": "Jonny Quest (1964): 15 Datos RAROS que No Sabías",
    "topic": "Jonny Quest",
    "evidence": "BackBefore 1960s TV facts 8-15x (Lost in Space, Twilight Zone); Hanna-Barbera prime-time nostalgia",
-   "footage": "archive.org Jonny Quest episodes (some uploads); short clips"
+   "footage": "archive.org Jonny Quest episodes (some uploads); short clips",
+   "used": "p03v44"
   },
   {
    "title": "Las Caricaturas de 1989 que Desaparecieron Demasiado Pronto",
@@ -137,7 +141,8 @@
    "title": "Popeye Conoce a Simbad (1936): Los Sets REALES en Miniatura — 10 Datos",
    "topic": "Popeye the Sailor Meets Sindbad the Sailor (1936) + Fleischer stereoptical process",
    "evidence": "Ink and Anchor 'Popeye Meets Sindbad real miniature sets' 42K; Popeye cluster 45x/11x/9.6x",
-   "footage": "PD (copyright not renewed) — archive.org full print; verify on Wikipedia before build"
+   "footage": "PD (copyright not renewed) — archive.org full print; verify on Wikipedia before build",
+   "used": "p04v44"
   },
   {
    "title": "Jack Mercer: La Voz de Popeye que Empezó Como Dibujante",
