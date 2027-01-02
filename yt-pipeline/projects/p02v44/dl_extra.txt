@@ -1,0 +1,21 @@
+OW once-upon-a-time-in-the-west-1968/Once-upon-a-time-in-the-west_1968.mp4 @0+121
+OT turner_video_462/462.ia.mp4 @0+172
+M7 the-magnificent-seven-1960_202109/The-magnificent-seven_1960.mp4 @0+163
+DW sinema-trailer_death-wish/Death Wish - Trailer (480p_24fps_H264-128kbit_AAC).mp4 @0+142
+MM MrMajestykTrailer/MrMajestykTrailer.mp4 @0+94
+RR rider-on-the-rain-1970/Rider on the Rain 1970.mp4 @0+90
+CS TerenceYoungsColdSweat1970ShortMovieTrailer/DeLaPartDesCopains-usTrailer1_512kb.mp4 @0+150
+RS red-sun-1971/Red-sun_1971.mp4 @0+212
+ME mechanic_202108/Mechanic.ia.mp4 @0+140
+DH death-hunt-1981/Death Hunt 1981.ia.mp4 @0+150
+IR turner_video_15603/15603.ia.mp4 @0+149
+BP turner_video_379234/379234.ia.mp4 @0+97
+MK MachineGunKelly1958/MachineGunKelly1958.mp4 @700+240
+HT 1975-hard-times_202402/1975 Hard Times.mp4 @900+240
+DD dd_20260705/DD.mp4 @1500+240
+DE dd_20260705/DD.mp4 @4200+240
+GE the-great-escape-historical-war-epic-1963/The Great Escape, historical war epic, 1963.mp4 @2700+240
+GF the-great-escape-historical-war-epic-1963/The Great Escape, historical war epic, 1963.mp4 @4500+240
+DROPPED: HW (House of Wax trailer = title cards only), BK (Breakout trailer faded + bikini shot), first GE (was a 2003 video-game trailer, replaced with film slices GE/GF)
+# ranges hand-checked on 5-8 s contact sheets: excluded DW assault/mugging/gunfire (DW 5-30, 85, 105-125), RS lingerie scene (93-113), RR underwear/choking (5-15, 40-70), DE brothel/pin-up backdrop (0-85, 120-210), MK scuffle (216-230), HT balcony undress (125-140), ME gun/fight shots, M7 gunfights (15-35, 140+), DH gun/explosion, IR fire/crop-top, all title/credit/studio-logo cards (Paramount, MGM, StudioCanal)
+# no watermarks found; only thin letterbox bars (engine scale/crop), no crop needed
